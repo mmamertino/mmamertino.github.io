@@ -28,6 +28,11 @@ listing:
     template: _templates/events.ejs
 ---
 
+## Speaking and events
+
+::: {#events}
+:::
+
 ## Selected coverage
 
 ::: {.measure}
@@ -36,11 +41,6 @@ listing:
 
 ::: {#rest}
 :::
-:::
-
-## Speaking and events
-
-::: {#events}
 :::
 
 ## For organizers
