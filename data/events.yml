@@ -8,6 +8,13 @@
 #   photo: assets/img/event-file-name.jpg     # optional
 #   photo_alt: "What the photo shows"
 
+# Session title and day are from Mariano's own post about the panel; the linked
+# Banca d'Italia page confirms the symposium, its dates (20-21 April 2026) and venue.
+- title: 'Panel: "AI, Economic Growth, Productivity, and Labor"'
+  venue: "International Economic Symposium Banca d'Italia-NABE, Rome"
+  date: 2026-04-20
+  url: https://www.bancaditalia.it/media/agenda/2026-04-20_international-economic-symposium-banca-d-italia-nabe/?com.dotmarketing.htmlpage.language=1
+
 - title: 'DG ECFIN on "Digitalisation in a low growth environment"'
   venue: "European Commission, Brussels"
   date: 2019-10-10

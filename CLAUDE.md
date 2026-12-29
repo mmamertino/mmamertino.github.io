@@ -93,6 +93,12 @@ Each file starts with a comment that documents every field. One example of each:
 
 A post is a folder `writing/posts/<slug>/index.qmd` with `title`, `date`, `description` (one sentence) and `image: /assets/img/cards/<slug>.png` in its front matter. Run `scripts/cards.R` to make the card.
 
+- Charts for a post sit in the post's own folder as `figure-1.png`, `figure-2.png` ... Each needs a description for screen readers: `![caption](figure-1.png){fig-alt="What the chart shows."}`.
+- Only Mariano's own charts are stored. Where an article used someone else's chart, the post says so and links to the original.
+- A post in Italian adds `lang: it` and starts its `description` with "In Italian."
+- A post first published on LinkedIn ends with a note linking the original.
+- `writing/Articles/` is Mariano's private LinkedIn export. It is ignored by git and must never be committed or published.
+
 ## Citation style and themes
 
 One style for every entry, produced by `_templates/publications.ejs`:

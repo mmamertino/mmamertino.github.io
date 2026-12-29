@@ -1,0 +1,36 @@
+---
+title: "Stuck Between Two Economic Models? Italy and the participation of women in the labor market"
+date: 2024-12-11
+description: "Northern Italy is moving toward a model where work and motherhood coexist, while in the South the two still conflict."
+image: /assets/img/cards/italy-women-work-two-economic-models.png
+---
+
+Italy faces a critical crossroads in its labor market and demographic dynamics, caught between two economic models that shape women’s participation in the workforce and fertility rates. While wealthier northern regions are adapting to a modern framework where work and motherhood coexist, the southern regions remain entrenched in traditional patterns, where these roles are often in conflict. Addressing this divide is essential for Italy to reverse declining birth rates, increase female labor force participation, and tackle the challenges of an aging population.
+
+### The ”new” relationship between fertility and women’s labor force participation
+
+Historically, wealthier countries with higher numbers of women in the workforce tended to have lower fertility rates than poorer countries with fewer working women. This followed the traditional economic model, where the opportunity costs of child-rearing for working mothers were significant. However, by 2000, this trend had reversed (see Figure 1).
+
+**Figure 1**
+
+*Chart not shown here: it was made by The Economist, not by me. You can see it in the [original post on LinkedIn](https://www.linkedin.com/pulse/stuck-between-two-economic-models-italy-participation-mamertino-qsahc/).*
+
+(Source: The Economist)
+
+Today, fertility rates are highest in advanced economies where more women are employed. In this "new" economic model, societal and economic shifts have made it easier for women to balance work and motherhood. Factors such as flexible labor markets, supportive partners, progressive social norms, and effective family policies have all contributed to this change.
+
+### Stuck between two models
+
+Italy, however, appears to be caught between these two models. The wealthier central and northern regions are increasingly aligning with the "new" economic model I just described. In these areas, combining a career with motherhood is less of a challenge, and especially so in provinces where a relatively high share of women is already active in the labor force, as reflected by the positive relationship between fertility rates and women’s participation (see the blue line in Figure 2 below). Conversely, in the poorer southern regions, the traditional conflict between work and family life persists. While women in the South are less likely to work and have more babies overall, fertility tends to decrease in provinces where female labor force participation is higher (see the red line in the chart). The chart highlights a telling example of this trend in my home region of Calabria, which has the country’s second-lowest rate of female labor force participation. Even within the relatively small region, the province with the highest share of working women (Catanzaro) has significantly lower fertility rates than neighboring provinces such as Vibo Valentia and Crotone, where fewer women are in the workforce.
+
+**Figure 2**
+
+![](figure-2.png){fig-alt="Scatter plot of total fertility rate against female labor force participation (%) across Italian provinces. A red trend line slopes down for provinces below 50% participation and a blue one slopes up above 50%; Bolzano stands out with the highest fertility, above 1.5."}
+
+### Conclusions
+
+With one of the fastest-aging populations globally and relatively low net migration—due to both high emigration and low immigration—Italy’s most pressing challenge in the coming years will be raising female labor force participation to align with average OECD levels. To achieve this, the persistent negative cycle in the South must be addressed, where having children and maintaining a career remain fundamentally at odds for most women.
+
+::: {.archive-note}
+First published on [LinkedIn](https://www.linkedin.com/pulse/stuck-between-two-economic-models-italy-participation-mamertino-qsahc/) on 11 December 2024.
+:::

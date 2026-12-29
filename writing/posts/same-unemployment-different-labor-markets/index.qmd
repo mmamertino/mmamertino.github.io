@@ -1,0 +1,48 @@
+---
+title: "Same Unemployment, Different Labor Markets"
+date: 2026-01-26
+description: "Southern Europe's unemployment rate now matches the Nordic countries', but employment and participation rates still show a gap of more than ten percentage points."
+image: /assets/img/cards/same-unemployment-different-labor-markets.png
+---
+
+If you had told me in 2012 that Southern Europe would one day have lower unemployment than countries such as Sweden or Finland, I would have found that hard to believe. Back then, the sovereign debt crisis was in full swing, Greece and Spain were mired in double-digit unemployment, with rates touching 28% and 26% respectively at their worst. Italy and Portugal weren't far behind. Fast forward to late 2025, and the tables have turned: the population-weighted unemployment rate in the GIPS bloc now sits side-by-side with the SNIFD countries (Sweden, Norway, Iceland, Finland, and Denmark). Finland's unemployment rate has reached 10.6%—its worst level since 2010—while Sweden hovers at 8.8%. Meanwhile, Italy and Portugal have both hit 5.7%, and even Greece, which peaked at 28.3% in 2013, is now at 8.2%. [The Economist pointed this out](https://www.economist.com/finance-and-economics/2026/01/22/national-job-stereotypes-need-updating) with a pretty stark chart (see Figure 1). But, as many of us know, unemployment does not tell the whole story when it comes to the overall labor market performance in a country. What's happening beneath the convergence in unemployment we observed? I took a look at employment and labor force participation trends to understand this better.
+
+**Figure 1**
+
+*Chart not shown here: it was made by The Economist, not by me. You can see it in the [original post on LinkedIn](https://www.linkedin.com/pulse/same-unemployment-different-labor-markets-mariano-mamertino-evzgc/).*
+
+## Beyond headline unemployment: a more nuanced story
+
+Unemployment rates can flatter a country's labor market by ignoring those who have dropped out of the workforce altogether. **The employment rate**—**the share of the working-age population (15-64) actually in work**—**offers a more complete picture. And here, the gap between the two blocs remains wide.** The SNIFD average hovers around 76-77%, while the GIPS average has only recently climbed to about 65% (see Figure 2). That's an 11-12 percentage point gap that hasn't meaningfully closed since 2010. At the individual country level, the contrasts are even starker: Iceland leads with an employment rate of 85.5%, while Italy trails the pack at 62.4% (see Figure 3).
+
+**Figure 2**
+
+![](figure-2.png){fig-alt="Line chart of the employment rate, ages 15 to 64, 2010 to 2025. The GIPS average (Portugal, Italy, Greece, Spain) falls from about 58% to about 55% in 2013, then climbs to about 65%; the SNIFD average (Sweden, Norway, Iceland, Finland, Denmark) rises from about 72% to about 76%."}
+
+**Figure 3**
+
+![](figure-3.png){fig-alt="Dot plot of employment rates in nine countries: minimum since 2010, 2010-2024 average and latest value. The latest value is the highest in every country; the climb is steepest in Portugal, Greece and Spain, but only Portugal reaches the Nordic countries' 70% to 85% range."}
+
+**Labor force participation tells a similar story.** The SNIFD bloc has seen its participation rate climb steadily from around 78% in 2010 to roughly 82% today. The GIPS countries have made progress too—moving from about 68% to 71%—but this still leaves a gap of over 10 percentage points (see Figure 4). Italy remains an outlier, with a participation rate of just 66.4%, the lowest among all nine countries by a considerable margin, driven by low participation of both women and younger workers. Portugal, by contrast, has been the star performer in the GIPS group: its participation rate has risen from around 74% to 79%, narrowing its gap with the Nordics to less than 4 percentage points (see Figure 5).
+
+**Figure 4**
+
+![](figure-4.png){fig-alt="Line chart of the labor force participation rate, ages 15 to 64, 2010 to 2025. The GIPS average (Portugal, Italy, Greece, Spain) rises from about 68% to 71%; the SNIFD average (Sweden, Norway, Iceland, Finland, Denmark) rises from about 78% to 82%, so the gap does not close."}
+
+**Figure 5**
+
+![](figure-5.png){fig-alt="Dot plot of labor force participation rates in nine countries: minimum since 2010, 2010-2024 average and latest value. The latest value is the highest in every country, ranging from about 66% in Italy to about 90% in Iceland; Portugal, near 79%, is close to Nordic levels."}
+
+## So what's behind the headline convergence?
+
+A few factors stand out. First, structural reforms in Southern Europe—most notably Spain's 2021 labor market overhaul—have likely played a non-trivial role in bringing down unemployment. Second, rising female participation and higher retirement ages have expanded the workforce in countries that traditionally lagged behind. Third, and perhaps most importantly, the Northern European economies are facing headwinds of their own: Sweden and Finland have seen unemployment climb, while their Southern counterparts have benefited from a post-pandemic tourism boom and EU recovery funds.
+
+**Figure 6**
+
+![](figure-6.png){fig-alt="Dot plot of unemployment rates in nine countries: maximum since 2010, 2010-2024 average and latest value. In Portugal, Italy, Greece and Spain the latest rate is far below the peak (Greece from about 28% to about 8%); in Sweden and Finland it is close to the maximum."}
+
+Still, the fundamentals of labor market performance remain different. The average unemployment rate in the GIPS bloc since 2010 stands at around 14%, compared to just 6% for the SNIFD group. The same is true for employment and participation: Northern Europe's labor market is simply more inclusive. **The convergence in headline unemployment, while real and welcome, masks persistent structural differences that will take more than a business cycle to close.** For Southern Europe, the challenge now is to translate lower unemployment into higher employment and participation—particularly among women, where countries like Italy still lag far behind. As someone who was already watching these dynamics during the sovereign debt crisis, I'll admit: this moment feels almost surreal. But the hard work of convergence is far from over.
+
+::: {.archive-note}
+First published on [LinkedIn](https://www.linkedin.com/pulse/same-unemployment-different-labor-markets-mariano-mamertino-evzgc/) on 26 January 2026.
+:::

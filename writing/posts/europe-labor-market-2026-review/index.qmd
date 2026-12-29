@@ -1,0 +1,76 @@
+---
+title: "Europe's Labor Market: 2026 in Review and the Road Ahead"
+date: 2026-12-21
+description: "Euro area unemployment rose in 2026 for the first time since the pandemic, as employers hired less, young workers lost ground and job growth leaned on the public sector and on workers born abroad."
+image: /assets/img/cards/europe-labor-market-2026-review.png
+---
+
+> *The European labor market lost some of its shine in 2026. Unemployment is rising for the first time since the pandemic even though layoffs remain low, as employers hire less and young workers find it harder to get a foot in the door.*
+
+When it comes to the European labor market, I'd say 2026 was the year when the good news started getting a little less good. Not awful, by any means, but somewhat concerning. The euro area unemployment rate rose from 6.3% in October 2025 to 6.6% a year later, the first clear increase since the pandemic. The rate is still a full percentage point below its 2019 average of 7.6% and employment is still growing, albeit slowly. Meanwhile, this year’s energy shock is eating into workers’ pay.
+
+As 2026 draws to a close, the outlook looks uncertain once again. Here are some of the signals I’m tracking going into 2027:
+
+- Unemployment is rising even though layoffs remain low. Employers are simply hiring less, while the labor force keeps growing.
+- Young workers, who are more likely to be new hires, are the first to feel the slowdown.
+- The south of the euro area is no longer making up for the weakness of the north, and Germany keeps losing jobs.
+- In recent years, job growth had relied heavily on the public sector and on workers born abroad, and neither looks as dependable as we head into 2027 and beyond.
+
+Let’s take a closer look at each of them.
+
+### A low-to-flat-hire, low-fire labor market
+
+***Figure 1***
+
+![](figure-1.png){fig-alt="Line chart of hiring rates (share of workers who started their job in the past three months), 2019 to Q3 2026. Spain fell from 6.3% to 5.9% and France from 4.9% to 4.4%; Germany rose from 3.9% to 4.2%. Italy's line drops to 1.8%, flagged as under-recorded since 2024."}
+
+**Unemployment went up in 2026 because job growth did not keep up with the growth of the labor force.** Over the latest 12 months, the number of people working or looking for work in the euro area increased by 1.1 million, while the number of those with a job rose by 0.9 million. Labor force participation in the euro area has reached 75.8% of 15- to 64-year-olds, up from 73.5% in 2019 and higher than in the US (75.0%). Employment is still growing, but more slowly than before: it rose by 0.5% in the first three quarters of 2026 compared with a year earlier, down from 0.7% in the same period of 2025.
+
+So far, this has little to do with layoffs. In the EU (excl. Italy), about 1.3% of workers moved from a job into unemployment each quarter, the same share as in 2019. Employers are simply hiring less. The hiring rate (the share of workers who started their job in the past three months) has been falling since 2022 and is now below its 2019 level in France and Spain, although the number of hires is roughly back to where it was in 2019. Over the latest 12 months it stood at 4.2% in Germany, down from 4.6% in 2022, at 4.4% in France, down from 5.2%, and at 5.9% in Spain, down from 6.4%. The fall looks even steeper in Italy, but hiring data for Italy is problematic (see note below). Employers are also advertising fewer jobs, with the euro area job vacancy rate at 2.2% over the latest 12 months, well below the 3.2% recorded in 2022 and roughly back at its 2019 level. In addition, most of the new jobs are in the public sector. Public administration, education and health account for about 530,000 of the 670,000 jobs added in the euro area in the year to the third quarter.
+
+### Fewer openings for young workers
+
+***Figure 2***
+
+![](figure-2.png){fig-alt="Line chart of employment in the Euro Area excluding Italy, 2019 to 2026, with 2019 = 100. Under-25 employment dropped to about 91 in the pandemic, climbed above 110, dipped after mid-2025 and recovered; employment of 25 to 74 year olds rose steadily to about 106."}
+
+Young people are the first to pay the price of a hiring slowdown. Under-25s make up only 9% of workers in the Euro Area (excl. Italy), but they account for a third of all new hires. Over the latest 12 months their employment slipped by 0.3%, while employment among 25- to 74-year-olds grew by 0.6%. Youth employment had grown almost without interruption since 2021, peaking in the second quarter of 2025. It then fell for three quarters in a row, by 1.4% in total and 0.9% in the first quarter of 2026 alone, before recovering in the second and third quarters to where it had been a year earlier. **Youth unemployment is also on the rise in the two largest economies**: in the year to October it increased from 7.2% to 7.6% in Germany and from 21.3% to 21.5% in France, and in both countries it is now higher than in 2019. Spain is the exception here, with youth employment up 6.8% and youth unemployment falling (albeit, from higher levels). This recent deterioration comes after a few good years for young workers in Europe, with youth employment still 11% higher than in 2019, compared with 6% for older workers. **However, the European labor market seems to have become better at keeping people in work than at bringing new people in.** Workers aged 55 and over account for as much as 80% of the growth in employment among 25- to 74-year-olds since 2019.
+
+### The south is no longer making up for the north
+
+***Figure 3***
+
+![](figure-3.png){fig-alt="Grouped bar chart of the change in the unemployment rate over each year to October, 2024 to 2026, in percentage points. In the year to October 2026: Germany +0.3, France +0.3, Netherlands 0.0, Italy +0.8, Spain +0.1, after two years of falls in Italy and Spain."}
+
+**Since 2023, falling unemployment in Southern Europe had offset rising unemployment in the north. That was no longer the case in 2026, when unemployment rose or stood still in each of the euro area’s five largest economies.** Among them, Germany stands out as the country where weak hiring has already turned into job losses. Employment fell by 0.5%, or 220,000 jobs, in the year to the third quarter. Manufacturing alone lost 178,000 jobs and now employs almost 9% fewer people than at the end of 2019. The unemployment rate reached 4.1% in October, compared with about 3% in 2019, and unemployed Germans are finding it much harder to get back into work: about 25% of them moved into a job each quarter, down from 32% in 2022. The picture is not much brighter in France, where employment was flat, unemployment rose from 8.0% to 8.3% and the seasonally adjusted hiring rate fell in the third quarter to its lowest level since the 2020 lockdowns. Spain is still the star performer, but it is losing some momentum. Employment grew by 1.9% in the year to the third quarter, down from about 2.5% a year earlier, while the unemployment rate edged up from 10.2% to 10.3%. Italy deserves a separate mention, as it accounts for about 40% of the euro area’s rise in unemployment. The Italian unemployment rate climbed from 5.7% to 6.5% even though employment grew by 1.2%, because the number of people working or looking for work grew even faster.
+
+### Job growth depends on workers born abroad
+
+***Figure 4***
+
+![](figure-4.png){fig-alt="Grouped bar chart of the yearly change in euro area employment by country of birth, in thousands of people. Born abroad: +1,778, +1,388, +1,209 and +984 in the years to Q3 2023 through Q3 2026. Born in the country: +1,155, +613, +209 and minus 38."}
+
+**Workers born abroad have been the main engine of European job growth in recent years.** Since 2022, people born in another country account for about 75% of employment growth in the euro area, or 4.9 million of the 6.5 million additional people in work. Over the latest 12 months they account for all of it: employment of foreign-born workers rose by about 980,000, while employment of the native-born slipped slightly. Spain is a case in point. Three-quarters of the jobs added there over the past year went to people born abroad, who now hold a quarter of all jobs, up from a fifth in 2022.
+
+However, this engine is slowing down. The yearly gain in foreign-born employment has fallen by almost half, from 1.8 million in the year to the third quarter of 2023 to 1.0 million in the latest year. In Germany it dropped from 334,000 to 132,000, while native-born employment shrank by 211,000. Politics points in the same direction. German net migration is falling toward zero, Spain’s incoming government plans to introduce quotas for foreign workers and France votes in the spring with immigration at the center of the campaign, [the Financial Times reported](https://www.ft.com/content/dde9d24d-f2a4-4a68-9def-f0be8dc48d1f).
+
+### What does all this mean for 2027?
+
+The European Central Bank expects the unemployment rate to average 6.4%, the same as in 2026, with employment growing by just 0.4%. If fewer workers arrive from abroad, the labor force will grow more slowly, which may prevent unemployment from rising much further even if hiring stays weak. Pay is probably the bigger concern. Inflation reached 4.0% in October in the wake of this year’s energy shock, well above negotiated wage growth of 2.3% in 2026. With fewer vacancies and fewer job moves, workers have little bargaining power to make up the difference. The labor market will likely continue to be a tough one for new entrants and young workers. It’s reassuring to see that the official outlooks look fairly benign on jobs: the European Commission also expects unemployment in the EU to stay close to record lows, and the ECB sees it falling again in the euro area from mid-2027. My sense is that this holds only as long as employers keep holding on to the workers they have. Germany is a warning here, as the share of workers moving from a job into unemployment each quarter has edged up from 0.7% in 2023 to 0.9% in 2026 and employment is falling. If layoffs pick up elsewhere, Europe’s frozen labor market could quickly turn into an actual downturn.
+
+### About the data
+
+The figures in this post are based on my analysis of Eurostat data. Unemployment rates are seasonally adjusted and run through October 2026, while figures on employment, hiring and vacancies run through the third quarter of 2026. “The latest 12 months” refers to the four quarters ending in the third quarter of 2026, compared with the previous four.
+
+Italy is included in the totals for unemployment, employment, the labor force, vacancies and employment by country of birth. It is left out of the figures on hiring, on moves into and out of work and on employment by age, because since 2024 its labor force survey has recorded far fewer job changes than the country’s administrative records. Its hiring rate appears in the chart for reference only.
+
+*Sources:*
+
+- [Eurostat](https://ec.europa.eu/eurostat/data/database): labor force survey, monthly unemployment, quarterly national accounts, job vacancy statistics and flash inflation estimate
+- European Central Bank: [staff macroeconomic projections](https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html) (December 2026) and [wage tracker](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261104~caf181d7ac.en.html) (November 2026)
+- European Commission: [Autumn 2026 Economic Forecast](https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/economic-forecasts/autumn-2026-economic-forecast-shows-continued-growth-amid-higher-inflation_en)
+- [OECD](https://data-explorer.oecd.org/): labor force participation rate in the United States
+
+::: {.archive-note}
+First published on [LinkedIn](https://www.linkedin.com/pulse/europes-labor-market-2026-review-road-ahead-mariano-mamertino-bhxce/) on 21 December 2026.
+:::

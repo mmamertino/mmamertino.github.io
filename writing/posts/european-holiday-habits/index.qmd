@@ -1,0 +1,40 @@
+---
+title: "European Holiday Habits: The North-South Vacation Divide 🏖️🌍"
+date: 2024-08-15
+description: "Eurostat data show a North-South divide in when Europeans take their holidays, how often they travel and how long they stay away."
+image: /assets/img/cards/european-holiday-habits.png
+---
+
+On the day of *Ferragosto* (*Feriae Augusti*), the quintessential peak of summer in Italy celebrated since Roman times, it's as good a time as any to explore the holiday habits of people across Europe. Let's delve into the data to see how Europeans schedule their holidays, how often they get away, and for how long.
+
+**When to take off?**
+
+Europeans generally favor the summer months for their longer escapes, with a sharp peak in July and August. However, there is a notable North-South holiday divide. Southern Europeans overwhelmingly prefer the hot summer months for longer trips, while Northern and Central Europeans are not quite as fixed on this period, suggesting a more flexible approach to vacation timing. This makes sense: everyone loves a sunny holiday, but public holidays, school closures, and workplace norms can heavily influence the scheduling of longer breaks. In countries like Greece, Italy, and Portugal, many people prefer to take longer trips during the hottest months of the European summer, which coincide with long summer school closures and company-wide shutdowns. In fact, Greek, Portuguese, and Italian holidaymakers are three to four times more likely than Germans to take a long break in August.
+
+One exception to this North-South divide is Spain. Spaniards do not seem to be as keen on the summer peak season and tend to distribute their four-plus-night breaks more evenly between April and August than other Southern Europeans. Meanwhile, those in the cooler Northern European climates show a more distributed pattern even throughout the summer months, perhaps making the most of the less predictable sunny days. Among Northern Europeans, Belgium stands out as an outlier. The timing of longer holidays in Belgium closely resembles that of Spain, with the only difference being that July, not August, is the peak month for Belgians.
+
+![Source: Author's calculations based on Eurostat data.](figure-1.png){fig-alt="Line chart of the share of yearly personal trips of 4 nights or more taken in each month of 2019, for 11 EU countries and the EU27. Trips bunch in July and August: Greece peaks near 40% in August, Portugal and Italy near 33%, while Germany's line is much flatter."}
+
+**Staying locally vs. jet-setting away**
+
+Belgium also stands out for another reason: a whopping 89.1% of Belgians take longer trips outside their country's borders. People living in other small countries, such as Ireland and the Netherlands, follow closely in second and third place when it comes to their preference for trips abroad. However, the size of a country doesn't tell the whole story. Weather and easy access to sunny coastlines likely play a role, along with income and wages. For instance, 61.5% of longer trips taken by Germans are abroad, well above the EU average of 45%. On the flip side, countries like Greece, Portugal, and Spain, with their extensive coastlines and favorable climates, have more residents choosing to vacation locally. A couple of countries, however, don’t align well with this North-South divide. Despite Italy's beautiful Mediterranean coastline, Italians are not as keen on staying within the borders of the "bel paese." They are almost as likely as Polish people to travel abroad for longer holidays. Meanwhile, holiday habits in France are more patriotic. French residents are second only to Greeks in their strong preference for vacationing within national borders.
+
+![Source: Author's calculations based on Eurostat data.](figure-2.png){fig-alt="Horizontal bar chart titled 'Who goes abroad most often?', ranking 11 EU countries and the EU27 by the share of their 2019 personal trips of 4 or more nights that went abroad. Belgium is highest at close to 90%, the EU27 is around 45%, and Greece is lowest at under 20%."}
+
+**A few long trips or more frequent shorter breaks?**
+
+The last imperfect North-South divide emerges when we look at the frequency and duration of trips. Greek and Italian households typically take about one trip per year, but they make it count: 74.8% and 54.7% of their trips, respectively, are extended stays of four nights or more. Swedish households, on the other hand, travel most often, averaging 3.8 trips per year, though they tend not to stay away as long. Only 45.4% of trips taken by Swedish households are extended stays of four nights or more. Close behind are the Irish, French, Dutch, and Germans, who indulge in as many as three trips per year, with only 40% to 50% of their trips being longer getaways. These Europeans clearly love to get away whenever they can and can likely afford it, too.
+
+However, the North-South divide doesn’t explain everything. Spanish households seem to prefer shorter, more frequent trips, averaging 2.4 trips per year—more than double the number for Italians and Greeks. Of these trips, only 30.5% are extended stays, making their holiday preferences more like those of the Irish than the Italians. Similarly, Belgians exhibit "southern" holiday habits by taking only an average of two trips per year, but a relatively high share (60.2%) are extended stays. Finally, Portuguese households seem to get the worst of both worlds: they take only 1.4 trips per year (slightly above the Italian average), with extended stays of four nights or more accounting for just 31.4% of their trips—the second-lowest share in our analysis.
+
+![Source: Author's calculations based on Eurostat data.](figure-3.png){fig-alt="Two horizontal bar charts for 11 EU countries and the EU27 in 2019. Left: average number of personal trips per household, from nearly 4 in Sweden to about 1 in Greece. Right: share of trips lasting 4 or more nights, from about 75% in Greece to about 30% in Spain."}
+
+**Wrapping it up**
+
+In conclusion, whether Europeans are stretching out under the Mediterranean sun, exploring the vast European cultural and natural landscape, or simply enjoying a change of scenery closer to home, their approach to vacationing reveals much about differences in cultural preferences, workplace and societal norms, economic factors, and lifestyle.
+
+As with any macro analysis, the averages I presented mask a lot of variation, and I'm sure many of my LinkedIn connections have holiday habits that do not align with the trends of the country they live in. At least I know I don't, as I type this article from my work desk on the peak day of the Italian summer. There's nothing quite like the peace of a Mediterranean beach in the quieter shoulder season, if you ask me. But for those whose holiday habits do align with European trends, I hope you enjoy your time off!
+
+::: {.archive-note}
+First published on [LinkedIn](https://www.linkedin.com/pulse/european-holiday-habits-north-south-vacation-divide-mariano-mamertino-x660f/) on 15 August 2024.
+:::

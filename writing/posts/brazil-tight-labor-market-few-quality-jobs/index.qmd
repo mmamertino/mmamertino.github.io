@@ -1,0 +1,40 @@
+---
+title: "Segmented Progress: A tight labor market, but few quality jobs in Brazil"
+date: 2025-04-28
+description: "Brazil's labor market is tight and growth looks strong, yet most new jobs are low-paid, and housing and agribusiness show the same split."
+image: /assets/img/cards/brazil-tight-labor-market-few-quality-jobs.png
+---
+
+On the surface, Brazil’s economy looks strong. Real GDP grew by 3.4% in 2024, supported by robust household consumption driven by rising incomes and strong employment. On the labor market front, solid job creation and wage growth are expected to continue fueling household consumption this year. Demand for key exports such as soybeans remains strong, and the trade war between China and the US presents opportunities for gaining export shares. Yet behind this flattering macro picture lies a more fragmented economic reality. Job creation has been strong, but the quality and distribution of these new roles raise concerns — with employment increasingly concentrated in lower-wage sectors and signs of deepening polarization. In a country where GDP per capita remains stuck at middling levels, these shifts point to a broader disconnect: growth that appears healthy on the surface but is unevenly felt across the workforce and across cities. Let’s take a closer look.
+
+**Brazil’s tight labor market isn’t delivering quality jobs**
+
+Beneath the stable macro indicators, the labor market is showing signs of deepening polarization. [According to an analysis of the latest data](https://ibre.fgv.br/sites/ibre.fgv.br/files/arquivos/u65/03ce2025_nelson_marconi_0.pdf) released by Brazilian Institute of Geography and Statistics (IBGE) last month, a large share (65%) of new employment created in the private sector since 2012 has occurred in lower-wage roles, while what used to be middle-wage occupations have seen a relative decline in pay at the same time. The labor market is as tight as it was in 2012, but the average quality of the jobs being created since then has declined. Most of the new roles offer lower relative pay, and even occupations requiring higher qualifications have seen a drop in relative earnings. As the chart below shows, most job growth is occurring at the extremes: high-skill, high-pay professions in health and technology, and low-skill service roles like drivers, care and personal service workers, and food vendors. Even though unemployment remains low, and wage growth is positive on average, job quality is slipping — with more precarious, informal, or low-mobility occupations becoming more prevalent.
+
+*Figure 1*
+
+*Chart not shown here: it was made by Fundação Getulio Vargas (IBRE), not by me. You can see it in the [original post on LinkedIn](https://www.linkedin.com/pulse/segmented-progress-tight-labor-market-few-quality-jobs-mamertino-z9d9f/).*
+
+(Source: Fundação Getulio Vargas - Instituto Brasileiro de Economia; Conjuntura Econômica - Março 2025)
+
+**A housing market that increasingly mirrors labor market segmentation**
+
+The polarization and downgrading we have observed in employment mirrors dynamics unfolding in another key area for Brazil’s workers: urban housing markets, particularly in large cities like São Paulo. [In a country where more than 87% of the population lives in cities](https://newsletters.brazilian.report/p/brazil-more-urban-than-you-think) — a rate higher than that of the United States or Germany — that matters a lot. Looking at the past 15 years or so, a pattern of polarization emerges not just in who’s getting hired, but also in who’s being housed. From the vantage point of Europe or even the US, the Brazilian housing market seems a bit of an outlier. Housing supply has outpaced population growth for the past decade. Theoretically, this rising stock of new homes should push prices down. In practice, however, prices remain high — because new units overwhelmingly target medium- to high-income buyers. If, on the labor side, Brazil has seen strong job creation skewed towards the bottom of the pay distribution, most new housing construction targets high-income brackets. Just as the labor market generates jobs that many struggle to live on, the housing market builds homes that many can hardly afford. Much of what is being built is simply out of reach for the very people who are taking up the service jobs the Brazilian economy mostly creates. In both cases, headline indicators (more jobs, more housing) obscure underlying structural shifts in the quality and accessibility of what’s being supplied.
+
+*Figure 2*
+
+*Chart not shown here: it was made by WRI Brasil, not by me. You can see it in the [original post on LinkedIn](https://www.linkedin.com/pulse/segmented-progress-tight-labor-market-few-quality-jobs-mamertino-z9d9f/).*
+
+(Source: WRI Brasil)
+
+**Agribusiness: more output, fewer farm jobs**
+
+Agribusiness — one of Brazil’s most productive and booming sectors — illustrates similar contradictions. [Brazil’s agribusiness sector employed 28 million people in 2024](https://newsletters.brazilian.report/p/high-yields-jobs-headcounts) — the highest number in over a decade — but the headline masks a deeper structural shift. The growth in employment is largely driven by upstream and downstream activities (such as processing, logistics, and exports), not by farms themselves. In fact, agricultural establishments are employing fewer people over time, as mechanization, consolidation, and productivity gains reduce the need for rural labor. So while more Brazilians are working in the sector, farms themselves are employing fewer people, and agribusiness is occupying a smaller share of the country’s overall workforce. It's another example of how employment quantity and its structure often tell different stories. In some respects, this shift away from direct farm employment is a welcome development. Elementary agricultural occupations are among the lowest paid in the country, with limited prospects for upward mobility. Moving out of these roles can, in principle, open opportunities for better wages and working conditions. However, wider occupational trends suggest that many of these transitions are not toward high-skill or high-pay jobs, but rather into low-paid services — particularly roles like delivery drivers, food vendors, and personal care workers, positions that have grown steadily since 2012. While these jobs may offer slightly higher earnings than rural farm work, they are often precarious, informal, and heavily concentrated in high cost-of-living urban centers like São Paulo and Rio de Janeiro. This raises questions about the true gains from rural-to-urban labor mobility under current structural conditions.
+
+**Conclusion**
+
+Across labor, housing, and even booming sectors like agribusiness, a consistent pattern emerges: nominal growth masking segmented outcomes. Brazil is adding jobs, building housing, and expanding key industries — but these gains are unevenly distributed, reinforcing a model where the lived experience of the majority remains precarious.
+
+::: {.archive-note}
+First published on [LinkedIn](https://www.linkedin.com/pulse/segmented-progress-tight-labor-market-few-quality-jobs-mamertino-z9d9f/) on 28 April 2025.
+:::

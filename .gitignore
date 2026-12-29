@@ -10,3 +10,6 @@ website-rebuild-instructions.md
 /.quarto/
 **/*.quarto_ipynb
 .claude/
+
+# LinkedIn data export: raw personal archive, never commit or publish
+writing/Articles/

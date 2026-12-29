@@ -1,0 +1,73 @@
+---
+title: "Europe's Low-Hire, Low-Fire Labor Market"
+date: 2026-10-26
+description: "Euro area employers are hiring less while job losses stay low and employment still grows: the marks of a low-hire, low-fire labor market."
+image: /assets/img/cards/low-hire-low-fire-europe.png
+---
+
+### Employers across the euro area are hiring less, but job losses remain low by historical standards and employment is still growing. Spain is the exception, while Germany and France show early signs of strain.
+
+The hiring rate, *the share of workers who started their current job in the past three months*, has been falling across the euro area since the post-pandemic hiring rush peaked in 2021–2022, and the slowdown hasn't ended. But employment is still growing, job losses remain low and fewer workers are switching employers. Those are the typical telltales a low-hire, low-fire labor market.
+
+## Key points
+
+- Hiring rates fell over the latest 12 months in the euro area and Spain, and held roughly steady in Germany and France. Yet euro area employment grew 0.9% in 2025, or about 1.5 million jobs.
+- Hotels and restaurants hired less in all five, and manufacturing in four of them.
+- Job losses remain low by historical standards, though they are edging up in France and Germany, and fewer workers are switching employers. In the EU, job-to-job moves slipped to 2% of workers in 2025, the lowest reading since 2020.
+- Spain is the exception, with more people finding jobs and fewer losing them. In France, job losses are rising, and in Germany, unemployed people are finding work much less often.
+- Italy's survey shows hiring roughly halving since 2022, while alternative administrative records show it almost flat, so its figures should be read with caution (see note below).
+
+## A weaker hiring landscape almost everywhere
+
+By the end of 2025, the euro area hiring rate was 4.1%, below its 2019 average of 4.5%. France and Spain were also below pre-pandemic levels, while Germany, at 4.3%, remained above. Italy's survey shows its rate falling from 3.7% at the end of 2023 to 1.7% by mid-2025, a drop that administrative records don't show (see note on Italy).
+
+![](figure-1.png){fig-alt="Line chart of hiring rates (share of workers who started their job in the past three months), 2015 to 2026, for the euro area, Germany, France, Italy and Spain. All plunge in the 2020 lockdowns, rebound, then drift down; Spain is highest near 6% and Italy falls below 2%."}
+
+> **A note on Italy**- Italy's survey figures no longer agree with its administrative records. Since the start of 2024, the survey shows the number of people who recently started a job falling by about half, while payroll records from the social security institute (INPS) and the Ministry of Labor's contract records show hiring roughly flat. I haven't been able to find out why. Differences in coverage and in the mix of contracts don't explain it. So Italy's figures should be read with caution, including their weight in the euro area totals. Without Italy, the euro area's 2025 drop in the hiring rate would be about half as large, hires since 2022 would be down 7.5% rather than 12.5%, the fall in job finding would be about a third as large, the share of workers leaving the labor force would be roughly flat, and the job-loss rate would be edging up, not down.
+
+All five remain below their post-pandemic peaks. The euro area, France and Spain are 0.6 to 0.7 percentage points short, and Germany 0.4.
+
+![](figure-2.png){fig-alt="Dot plot of hiring rates in the latest 12 months against the 12 months before and the post-pandemic peak. Italy 2.12% to 1.77%, euro area 4.30% to 4.09%, Spain 5.95% to 5.84%, Germany 4.27% to 4.26%, France 4.47% to 4.52%; all sit below their 2021 or 2022 peaks."}
+
+## Where the slowdown is coming from
+
+Figure 3 splits each country's change in the hiring rate by industry, in percentage points; each country's bars add up to its total change. Industry figures lag the headline numbers, so the chart compares 2025 with 2024 for the euro area, France and Italy, and the year to June 2026 for Germany and Spain.
+
+![](figure-3.png){fig-alt="Horizontal bar chart of each industry's contribution to the change in the hiring rate, in percentage points, for the euro area, Germany, France, Italy and Spain. Most bars are negative; Italy's are largest, about 0.14 points down in hotels and restaurants and in manufacturing."}
+
+Two industries stand out. Hotels and restaurants, which have one of the highest hiring rates of any industry, hired less in all five, and manufacturing in four. In the euro area, whose rate slipped 0.21 points to 4.09% in 2025, manufacturing took off 0.04 points, and hotels and restaurants and retail and wholesale trade 0.03 each.
+
+- Spain bucks some of these trends. It is the only one of the five where factories hired more, and professional and scientific services and arts, entertainment and recreation hired more too; together the three added about 0.10 points. Its overall decline was small, 0.11 points to 5.84%, and each of these shifts involves only around 10,000 people, small enough to partly reflect sampling noise.
+- France's rate fell 0.22 points in 2025. Professional and scientific services and manufacturing each took off about 0.04 points, while education added back 0.03. The rate edged up 0.05 points over the year to June 2026, too little to call a turn, and with employment stalling and job losses rising, it looks more like extra churn than a recovery.
+- Germany's rate barely moved, at 4.26% against 4.27% a year earlier. Less hiring in hotels and restaurants (0.06 points) and manufacturing (0.03) was roughly offset by more in education, administrative and support services and public administration. Employment among 15- to 64-year-olds fell 0.5%, though total employment was nearly flat as more over-65s are working.
+- Italy's survey shows a fall of 0.85 points spread across all 15 industries with enough data to measure, but for the reasons in the note on Italy, it's hard to say how much of that is real. Most of these declines come from employers hiring less, not from industries shrinking.
+- In the euro area, France and Spain, hotels and restaurants employ more people than a year earlier but hire a smaller share of their workforce, a sign that fewer staff are leaving.
+
+## Fewer moves, not fewer jobs
+
+A falling hiring rate doesn't have to mean a shrinking job market. In the euro area, new hires fell 4% in 2025 while employment among 15- to 64-year-olds grew 0.7%. Since 2022, hires are down 12.5% and employment is up 3%.
+
+Data that follow the same people from one quarter to the next point the same way (Figure 4). In the euro area, the share of unemployed people finding a job each quarter slipped from 24.9% in 2022 to 23.6% over the latest 12 months, the share becoming unemployed held at 1.3% to 1.4%, and the share leaving the labor force fell from about 2.75% to 2.4%. Job-to-job moves fell to 2% of EU workers a quarter in 2025, from 3% in each of the previous four years, though Eurostat rounds these to whole points, so the true drop may be smaller. And with the euro area vacancy rate down from 3.2% in 2022 to 2.2% in 2025, back around its 2019 level, there are fewer openings to move to. Spain is the most dynamic: more unemployed people are finding work (26.9%, up from 25.0%), fewer workers are losing jobs (2.5%, down from 3.0%) and employment grew 2.5%. In Germany, job finding has dropped from 31.8% to 26.5%, and in France job losses have risen from 1.7% to 2.0%. Italy's survey shows far larger moves that administrative records don't (see note on Italy).
+
+![](figure-4.png){fig-alt="Two-panel dot plot of quarterly job finding and job loss rates, 2022 average against the latest 12 months. Job finding fell in Germany (31.8% to 26.5%) and Italy (18.2% to 8.6%) and rose in Spain (25.0% to 26.9%); job loss fell in Italy (1.1% to 0.3%) and Spain (3.0% to 2.5%)."}
+
+## What to watch
+
+A low-hire, low-fire market stays stable only while job losses stay low, so that is the thing to watch. They are already rising in France, and unemployed Germans are finding work less often. If losses stay contained elsewhere, the euro area's labor market is cooling, with fewer openings and employers holding on to staff, rather than breaking down.
+
+## About the data
+
+- Data come from Eurostat's quarterly labor force survey statistics (table [lfsq\_egdn2](https://ec.europa.eu/eurostat/databrowser/view/lfsq_egdn2/default/table?lang=en)). The hiring rate is the number of employed people aged 15–64 whose current job began less than three months earlier, divided by all employed people aged 15–64.
+- Figure 1 is seasonally adjusted with X-13ARIMA-SEATS, applied separately to new hires and total employment in each country. Germany has no data for 2020.
+- Figures 2 and 3 use four-quarter averages of data that are not seasonally adjusted, so industry contributions add up exactly to the total change. Industries are NACE Rev. 2 sections. “Unallocated” covers people who did not report an industry, plus industries whose estimates Eurostat does not publish for every quarter compared.
+- Each period is compared with the four quarters before it: in Figure 2, July 2025 to June 2026 for the four countries and 2025 for the euro area; in Figure 3, 2025 for the euro area, France and Italy and July 2025 to June 2026 for Germany and Spain. The post-pandemic peak is the higher of the 2021 and 2022 averages.
+- The euro area covers its current 21 members, including Bulgaria, which joined in January 2026, for all years.
+- Employment changes compare four-quarter averages. Those for all workers cover ages 15 and over ([lfsq\_egan](https://ec.europa.eu/eurostat/databrowser/view/lfsq_egan/default/table?lang=en)); those set against hires or broken down by industry cover ages 15–64 (lfsq\_egdn2).
+- Figure 4 and the job finding and job loss rates come from Eurostat's seasonally adjusted quarterly transitions for ages 15–74 ([lfsi\_long\_q](https://ec.europa.eu/eurostat/databrowser/view/lfsi_long_q/default/table?lang=en)), published to one decimal place. Job finding is the share of unemployed people employed a quarter later; job loss is the share of employed people unemployed a quarter later, with those who leave the labor force counted separately. Euro area and German data start in 2021.
+- Job-to-job moves are Eurostat's experimental transition rates for ages 15–74 ([lfsi\_long\_e07](https://ec.europa.eu/eurostat/databrowser/view/lfsi_long_e07/default/table?lang=en)), rounded to whole percentage points. Vacancy rates are from [jvs\_q\_nace2](https://ec.europa.eu/eurostat/databrowser/view/jvs_q_nace2/default/table?lang=en), averaged over each year.
+- Eurostat changed the survey across the EU in 2021 and in France again in 2024. Comparisons with 2019, and France's comparisons with 2022, span these changes. The 12-month comparisons in Figures 2 and 3 do not.
+- Italy's survey figures since 2024 don't agree with administrative records, and Eurostat flags no break. Through 2023, the survey's count of recent hires was a steady 40% or so of new hires at private employers recorded by INPS (UniEmens); from 2024 it fell to about 20%, while INPS hires and job endings stayed almost flat. The gap is the same in private-sector industries alone, Ministry of Labor records (Comunicazioni Obbligatorie) also show hiring flat, and Istat's own flows show the same drop, so the gap is already in the survey data.
+
+::: {.archive-note}
+First published on [LinkedIn](https://www.linkedin.com/pulse/europes-low-hire-low-fire-labor-market-mariano-mamertino-etnaf/) on 26 October 2026.
+:::

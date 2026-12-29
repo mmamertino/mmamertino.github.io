@@ -1,0 +1,65 @@
+---
+title: "Le imprese italiane trattengono più valore e pagano meno"
+date: 2026-12-14
+description: "In Italian. Compared with Germany, Italian firms in manufacturing and in information and communication pass a smaller share of the value they create on to workers, which suggests there is room for higher pay."
+image: /assets/img/cards/imprese-italiane-valore-salari.png
+lang: it
+---
+
+> *Rispetto alla Germania, in diversi settori le imprese italiane trasferiscono ai lavoratori una quota più bassa del valore che producono, nonostante livelli di produttività che sembrerebbero permettere retribuzioni più alte. Il fenomeno è particolarmente evidente nella manifattura e nei servizi di informazione e comunicazione, e coinvolge ancora più settori tra le medie imprese. Il fisco conta, ma non basta a spiegare il divario.*
+
+«Da trent’anni ci sentiamo ripetere che i salari sono fermi perché la produttività è ferma, e la constatazione è diventata un alibi». Così il [Rapporto CNEL 2026](https://www.cnel.it/comunicazione-e-stampa/notizie/news/detail/2026/12/09/presentato-il-rapporto-cnel-2026--l-attrattivit%C3%A0-dell-italia-per-i-giovani-dei-paesi-avanzati) sull’attrattività dell’Italia per i giovani descrive la «trappola della produttività». Un indizio nella stessa direzione arriva dal capitolo sul Quarto capitalismo, basato sui dati dell’Area Studi Mediobanca: le medie imprese manifatturiere di questo gruppo generano 12,7 mila euro di valore economico aggiunto (EVA) per addetto, contro i 7,2 mila della manifattura nel suo complesso. Secondo il rapporto, questo lascia «spazio per aumentare le retribuzioni senza intaccare la redditività aziendale».
+
+L'osservazione mi ha colpito e mi ha spinto a cercare dati comparabili. Il rapporto, infatti, non dice quanto i lavoratori di queste imprese costino ai loro datori di lavoro. **La domanda è semplice: di ogni euro di valore aggiunto, quanto va al lavoro e quanto resta all'impresa? Per rispondere, uso le** [**statistiche strutturali sulle imprese**](https://ec.europa.eu/eurostat/databrowser/view/sbs_sc_ovw/default/table?lang=en) **di Eurostat e confronto Italia e Germania nei settori con più occupati tra quelli coperti e comparabili**, cioè con una quota simile di lavoratori indipendenti (titolari, soci e familiari che lavorano nell'impresa senza busta paga) nei due paesi: manifattura, informazione e comunicazione, servizi amministrativi e trasporti. La quota che resta all'impresa è misurata dal margine operativo lordo, una misura più ampia dell'EVA di Mediobanca: comprende anche ammortamenti e remunerazione del capitale e precede il pagamento delle imposte. Per evitare di sovrastimarla, imputo a ogni lavoratore indipendente il costo medio di un dipendente dello stesso settore.
+
+## Due settori in cui alle imprese italiane "resta" di più
+
+Nel 2024 alle imprese manifatturiere italiane è rimasto il 38 per cento del valore aggiunto, contro il 28 per cento in Germania (figura 1). La differenza non dipende dalla composizione dei due sistemi produttivi: il divario si osserva in 19 comparti su 24, dall’alimentare alla meccanica. Nell’informazione e comunicazione è ancora più ampio: 38 contro 24 per cento. Qui, però, una parte della distanza si spiega con il maggior peso delle telecomunicazioni in Italia. Negli altri due settori il quadro cambia: nei servizi amministrativi e nei trasporti alle imprese italiane resta quanto alle tedesche o meno, quindi il margine per aumentare le retribuzioni risulta minore o nullo.
+
+**Figura 1**
+
+![](figure-1.png){fig-alt="Grafico a punti: quota del valore aggiunto che resta alle imprese dopo il costo del lavoro, Italia e Germania, 2024. L'Italia supera la Germania in manifattura (38% contro 28%) e in informazione e comunicazione (38% contro 24%), non in trasporti e servizi amministrativi."}
+
+### Lavoratori meno produttivi dei tedeschi, ma pagati ancora meno
+
+Perché alle imprese italiane resta di più? Non perché i loro lavoratori producano più dei tedeschi: un’ora di lavoro nella manifattura italiana genera circa tre quarti del valore aggiunto di un’ora in Germania. Ma costa meno di due terzi (figura 2). Il costo del lavoro, insomma, resta più indietro della produttività, e lo stesso accade nell’informazione e comunicazione. Negli altri due settori, invece, salari bassi e produttività bassa vanno di pari passo.
+
+**Figura 2**
+
+![](figure-2.png){fig-alt="Grafico a punti: valore aggiunto per ora e costo del lavoro per ora in Italia, con Germania = 100, 2024. In manifattura (74 contro 64) e informazione e comunicazione (78 contro 64) il costo del lavoro è più indietro della produttività; non in trasporti e servizi amministrativi."}
+
+Quanto si potrebbe pagare in più? Se le imprese italiane destinassero al lavoro la stessa quota del valore aggiunto delle tedesche, un’ora di lavoro potrebbe costare al datore di lavoro il 15 per cento in più nella manifattura e il 22 per cento in più nell’informazione e comunicazione, con un conseguente aumento dei salari.
+
+### Non solo manifattura: anche le medie imprese degli altri settori potrebbero pagare di più
+
+Il quadro si amplia guardando alle imprese con 50-249 addetti, le più simili a quelle analizzate da Mediobanca nel rapporto CNEL. In queste imprese i lavoratori indipendenti sono pochissimi in ogni settore (in Italia, in media, circa uno per impresa, l'1 per cento degli addetti), e il confronto si può estendere a commercio, alloggio e ristorazione e servizi professionali. **Nella manifattura, le medie imprese italiane producono per ora quanto quelle tedesche, ma sostengono un costo del lavoro inferiore di circa un quinto.** In teoria, potrebbero usare questo margine per aumentare i salari fino al 26 per cento. Un divario simile emerge nel commercio, nei servizi amministrativi e professionali e nell'alloggio e ristorazione. In questi settori, tuttavia, il confronto è meno preciso: per la Germania occorre ricorrere all'[indagine Eurostat sul costo del lavoro](https://ec.europa.eu/eurostat/databrowser/view/lc_ncost_r2/default/table?lang=en), che restituisce valori più alti rispetto alle statistiche sulle imprese. Anche adottando questa stima più conservativa, il margine teorico per aumentare i salari resta tra l'11 e il 18 per cento (figura 3). Manifattura e questi altri settori occupano complessivamente 1,8 milioni di persone. Nell'informazione e comunicazione il margine è più contenuto, mentre nei trasporti si riduce a poco o nulla.
+
+**Figura 3**
+
+![](figure-3.png){fig-alt="Grafico a punti: aumento del costo del lavoro per ora se le imprese italiane con 50-249 addetti dessero al lavoro la stessa quota di valore aggiunto delle tedesche, 2024. Stima conservativa: da +26% in manifattura a +6% in informazione e comunicazione e meno 5% nei trasporti."}
+
+Perché il quadro cambia quando si considerano tutte le imprese (figura 1)? Soprattutto per il peso delle microimprese, che in Italia occupano più di un terzo degli addetti, contro circa uno su sei in Germania, e presentano produttività e margini mediamente più bassi.
+
+### Le tasse non spiegano il divario
+
+Se le imprese italiane pagassero molte più tasse di quelle tedesche, il maggior margine che trattengono potrebbe servire semplicemente a compensare il carico fiscale. Ma i dati non lo confermano. Secondo l’[Ocse](https://www.oecd.org/en/publications/corporate-tax-statistics-2025_6a915941-en.html), nel 2024 l’aliquota fiscale effettiva media su un investimento tipo era del 24,6 per cento in Italia, contro il 26,8 in Germania. Il divario nella quota di valore aggiunto che resta alle imprese persiste anche al netto delle imposte sul reddito. Applicando la quota del margine operativo lordo che le società versano in imposte sul reddito (9,6 per cento in Italia, 11,5 in Germania, secondo i [conti nazionali Eurostat](https://ec.europa.eu/eurostat/databrowser/view/nasa_10_nf_tr/default/table?lang=en)), alle imprese manifatturiere italiane resterebbe il 34 per cento del valore aggiunto, contro il 25 per cento a quelle tedesche. Anche includendo l’Irap nel calcolo, se non fosse già esclusa, la quota italiana resterebbe intorno a un terzo. Perché il divario sparisse, le manifatturiere italiane dovrebbero versare in imposte sul reddito più di un terzo del loro margine, tre volte e mezzo la media delle società italiane. Anche pagando l’aliquota legale piena indicata dall’Ocse, il 27,8 per cento, sull’intero margine, prima di dedurre ammortamenti e interessi, resterebbe loro il 27 per cento del valore aggiunto, più del 25 delle tedesche.
+
+### Lo spazio c’è, ma non è tutto profitto in tasca alle imprese
+
+Non tutto il margine finisce come profitto nelle tasche delle imprese: serve anche a coprire ammortamenti, interessi e remunerazione del capitale investito. Se le imprese italiane usassero più capitale di quelle tedesche, una parte del margine aggiuntivo servirebbe a remunerarlo. Per l’insieme delle società non finanziarie, gli ammortamenti pesano più o meno quanto in Germania, ma non è possibile verificare se lo stesso valga nei singoli settori.
+
+Anche il confronto tra paesi è necessariamente semplificato. Non teniamo conto delle differenze nella composizione della forza lavoro, per esempio in termini di istruzione, competenze, esperienza e mansioni, né di quelle nell'organizzazione produttiva, nella tecnologia e nel mix di prodotti. La produttività media di un settore, inoltre, non dice quanto possa permettersi di pagare di più ogni singola impresa. La Germania è un termine di paragone, non un controfattuale perfetto. **Con queste cautele, i dati vanno nella direzione indicata dal rapporto: nella manifattura e, con meno solidità, nell’informazione e comunicazione, così come nelle medie imprese di almeno cinque settori su sette, il lavoro è remunerato meno di quanto i livelli di produttività suggerirebbero**, prendendo la Germania come riferimento. Intanto, l’86 per cento delle imprese del Quarto capitalismo intervistate da Mediobanca fatica a trovare personale, mentre per il 90,8 per cento dei giovani espatriati che hanno risposto all’indagine online del CNEL i bassi salari sono stati un motivo rilevante o estremamente rilevante per partire. Il margine per aumentare le retribuzioni sembra dunque più ampio di quanto la trappola della produttività lasci credere.
+
+---
+
+### Nota metodologica
+
+- I dati sono le statistiche strutturali sulle imprese di Eurostat (sbs\_sc\_ovw) per il 2024, con il 2021-2023 come verifica, integrate dai dati Istat per le medie imprese italiane dei servizi, dall’indagine Eurostat sul costo del lavoro (lc\_ncost\_r2, lc\_nnum1\_r2), dai conti nazionali delle società non finanziarie (nasa\_10\_nf\_tr) e dalle statistiche Ocse sulla tassazione delle imprese. I valori sono in euro correnti, senza correzione per i livelli dei prezzi.
+- La quota che resta alle imprese è il margine operativo lordo (valore aggiunto meno retribuzioni e contributi sociali) in rapporto al valore aggiunto, dopo aver imputato a ogni lavoratore indipendente il costo medio di un dipendente del settore. A differenza dell’EVA di Mediobanca, non sottrae ammortamenti, imposte e costo del capitale. Lo spazio per aumentare le retribuzioni è l’aumento del costo del lavoro per ora che porterebbe la quota del valore aggiunto destinata al lavoro al livello tedesco.
+- I settori sono i maggiori per occupati tra quelli coperti da queste statistiche, esclusa la finanza, i cui dati italiani sono riservati. Per tutte le imprese restano quelli in cui la quota di lavoratori indipendenti supera quella tedesca di meno di 10 punti; per le medie imprese, dove sono circa l’1 per cento degli addetti, anche commercio, alloggio e ristorazione e servizi professionali. Costruzioni e sanità sono escluse perché il confronto non è omogeneo. Nelle medie imprese dei servizi il costo del lavoro tedesco, preso dall’indagine Eurostat, è corretto per uno scarto dell’8 per cento rispetto alle statistiche sulle imprese (stima di base, lo scarto medio di manifattura e costruzioni) o del 15 per cento (stima conservativa; 29 per cento nell’alloggio e ristorazione).
+
+*L’analisi è stata generata e verificata con Claude Code (sotto la supervisione dell’autore) che ha scaricato ed elaborato i dati, prodotto i grafici e controllato le cifre citate nel testo.*
+
+::: {.archive-note}
+Pubblicato originariamente su [LinkedIn](https://www.linkedin.com/pulse/le-imprese-italiane-trattengono-pi%C3%B9-valore-e-pagano-meno-mamertino-opmaf/) il 14 dicembre 2026.
+:::
