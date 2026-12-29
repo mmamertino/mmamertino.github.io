@@ -1,0 +1,30 @@
+# Renders the site and publishes it to the gh-pages branch.
+# Runs on every push to main, and by hand from the Actions tab.
+# From Quarto's guide: https://quarto.org/docs/publishing/github-pages.html
+# The site runs no R or Python while rendering (charts are made beforehand by
+# scripts/charts.R and committed as PNG), so no language setup is needed here.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+name: Quarto Publish
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: Render and Publish
+        uses: quarto-dev/quarto-actions/publish@v2
+        with:
+          target: gh-pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
