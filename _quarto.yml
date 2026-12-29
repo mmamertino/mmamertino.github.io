@@ -1,0 +1,68 @@
+project:
+  type: website
+  output-dir: _site
+  # Only these files become pages. Notes, instructions and data stay out of the site.
+  render:
+    - "*.qmd"
+    - "research/*.qmd"
+    - "writing/**/*.qmd"
+  resources:
+    - "assets/img/**"
+    - "assets/charts/**"
+    - "assets/cv/**"
+    - "assets/favicon.svg"
+
+website:
+  title: "Mariano Mamertino"
+  description: "Mariano Mamertino is a senior economist at the Burning Glass Institute. Research on jobs, education and skills."
+  # Test address. Changes to https://www.marianomamertino.com when the domain moves (Phase 4).
+  site-url: "https://mmamertino.github.io"
+  favicon: assets/favicon.svg
+  search: false
+  open-graph:
+    site-name: "Mariano Mamertino"
+    locale: en_GB
+  twitter-card:
+    creator: "@mmamertino"
+    card-style: summary_large_image
+  image: assets/img/social-card.png
+  image-alt: "Mariano Mamertino, economist. Research on jobs, education and skills."
+  navbar:
+    title: "Mariano Mamertino"
+    collapse-below: md
+    right:
+      - text: Research
+        href: research/index.qmd
+      - text: Writing
+        href: writing/index.qmd
+      - text: Media and speaking
+        href: media.qmd
+      - text: About
+        href: about.qmd
+  page-footer:
+    left: "© Mariano Mamertino"
+    right: "This site uses no cookies and no tracking."
+
+format:
+  html:
+    lang: en-GB
+    theme:
+      light: [default, assets/scss/site.scss, assets/scss/light.scss]
+      dark: [default, assets/scss/site.scss, assets/scss/dark.scss]
+    respect-user-color-scheme: true
+    page-layout: full
+    # No formulas on this site: 'plain' stops Quarto loading MathJax from an outside CDN on listing pages
+    html-math-method: plain
+    toc: false
+    anchor-sections: false
+    smooth-scroll: false
+    link-external-newwindow: false
+    citations-hover: false
+    footnotes-hover: false
+    code-copy: false
+    fig-cap-location: bottom
+
+# Rendered output of any computed chunk is stored in _freeze/ and committed,
+# so publishing never has to run R or Python.
+execute:
+  freeze: auto

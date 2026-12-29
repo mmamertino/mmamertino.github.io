@@ -1,0 +1,162 @@
+# Press coverage shown on the Media and speaking page.
+# Store only the headline, outlet, date, link and one sentence in our own words.
+# Never copy passages or images from the article.
+#
+# Fields
+#   title        Headline as the publisher shows it.
+#   outlet       Publisher name as it calls itself.
+#   date         Publication date shown on the article page.
+#   url          Link readers should follow. If the original is dead, put the archived copy here.
+#   original_url Optional. The dead original, kept for the record when url is an archived copy.
+#   archive_url  Optional. Wayback Machine copy of a link that still works but is blocked or paywalled.
+#   language     English | Italian | French ...   lang: two-letter code for non-English headlines.
+#   summary      One original sentence: what the piece covers and what Mariano is quoted on.
+#   featured     true shows it under "Selected coverage" (keep to 6-8); the rest go in the collapsed list.
+
+- title: "U.K. Lost Workers to EU During Covid and Brexit, LinkedIn Says"
+  outlet: "Bloomberg"
+  date: 2021-03-25
+  url: https://www.bloomberg.com/news/articles/2021-03-25/u-k-lost-workers-to-eu-during-covid-and-brexit-linkedin-says
+  archive_url: https://web.archive.org/web/20210327053902/https://www.bloomberg.com/news/articles/2021-03-25/u-k-lost-workers-to-eu-during-covid-and-brexit-linkedin-says
+  language: English
+  summary: "LinkedIn member data suggested more professionals moved from Britain to the EU than the other way over a year. Quoted on the contrast between migration with EU and non-EU countries."
+  featured: true
+
+- title: "Vaccine Unlikely to Halt Unemployment as U.K. Job Losses Reach Record High"
+  outlet: "Newsweek"
+  date: 2020-11-12
+  url: https://www.newsweek.com/vaccine-unlikely-halt-unemployment-uk-job-losses-reach-record-high-1546709
+  language: English
+  summary: "On the record rise in British job losses during the pandemic. Quoted on why vaccine progress would not quickly repair the jobs market, and on continued competition for vacancies."
+  featured: true
+
+- title: "Low demand for UK office workers reveals ‘asymmetric recovery’"
+  outlet: "The Guardian"
+  date: 2020-08-31
+  url: https://www.theguardian.com/business/2020/aug/31/low-demand-for-uk-office-workers-media-software-finance-reveals-asymmetric-recovery
+  language: English
+  summary: "LinkedIn hiring figures showed Britain's jobs rebound varying widely by sector. Quoted on white-collar industries such as finance, law and IT trailing the overall pace."
+  featured: true
+
+- title: "Coronavirus: Job vacancies in UK have fallen by more than 40% amid lockdown"
+  outlet: "Sky News"
+  date: 2020-04-21
+  url: https://news.sky.com/story/coronavirus-job-vacancies-in-uk-have-fallen-by-more-than-40-amid-lockdown-11976364
+  archive_url: https://web.archive.org/web/20200427161718/https://news.sky.com/story/coronavirus-job-vacancies-in-uk-have-fallen-by-more-than-40-amid-lockdown-11976364
+  language: English
+  summary: "On the steep drop in British job adverts during the first lockdown. Quoted on growth in healthcare hiring and the relative resilience of IT and software roles."
+  featured: true
+
+- title: "Linkedin vede lo stop del mercato del lavoro: \"Crollo delle assunzioni per Covid 19\""
+  outlet: "la Repubblica"
+  date: 2020-04-03
+  url: https://web.archive.org/web/20200608232849/https://www.repubblica.it/economia/miojob/2020/04/03/news/_covid_19_sta_portando_a_un_crollo_delle_assunzioni_-252765323/
+  original_url: https://www.repubblica.it/economia/miojob/2020/04/03/news/_covid_19_sta_portando_a_un_crollo_delle_assunzioni_-252765323/
+  language: Italian
+  lang: it
+  summary: "LinkedIn figures showed Italian hiring collapsing after the lockdown began. Quoted comparing the pattern with China's earlier experience and the prospects for recovery."
+  featured: true
+
+- title: "Linkedin. Covid-19 e tasso di assunzione"
+  outlet: "Avvenire"
+  date: 2020-04-01
+  url: https://web.archive.org/web/20200403203900/https://www.avvenire.it/economia/pagine/linkedin-covid-19-e-tassi-di-assunzione
+  original_url: https://www.avvenire.it/economia/pagine/linkedin-covid-19-e-tassi-di-assunzione
+  language: Italian
+  lang: it
+  summary: "LinkedIn data on the drop in Italy's hiring rate, set against China, Britain and France. Quoted on the parallel with China and the prospects for recovery."
+
+- title: "The US lags Europe and China in the labor market recovery race, economists say"
+  outlet: "CNBC"
+  date: 2020-03-30
+  url: https://www.cnbc.com/2020/03/30/the-us-lags-europe-and-china-in-the-labor-market-recovery-race-economists-say.html
+  language: English
+  summary: "A comparison of early pandemic labour market responses in the US, Europe and China. Cited from a research note on the plunge and partial rebound in Chinese hiring."
+  featured: true
+
+- title: "Cosa dicono i dati di Linkedin su ricerche di lavoro e assunzioni"
+  outlet: "Wired Italia"
+  date: 2020-03-30
+  url: https://www.wired.it/economia/lavoro/2020/03/30/lavoro-coronavirus-linkedin/
+  language: Italian
+  lang: it
+  summary: "LinkedIn data on job searches and recruitment during the coronavirus emergency. Quoted on the sharp fall in Italian hiring once lockdown rules took effect."
+
+- title: "Il lavoro dopo Covid-19: i dati e le previsioni di Linkedin"
+  outlet: "Forbes Italia"
+  date: 2020-03-30
+  url: https://forbes.it/2020/03/30/coronavirus-lavoro-dopo-covid-19-dati-e-previsioni-linkedin/
+  language: Italian
+  lang: it
+  summary: "LinkedIn hiring-rate data and expectations for work after the pandemic. Quoted on Italy's hiring collapse and the early signs of improvement seen in China."
+
+- title: "Forum Expat: à l’heure du Brexit, le lent effritement de l’attractivité britannique"
+  outlet: "Le Monde"
+  date: 2019-06-08
+  url: https://www.lemonde.fr/emploi/article/2019/06/08/a-l-heure-du-brexit-le-lent-effritement-de-l-attractivite-britannique_5473432_1698637.html
+  language: French
+  lang: fr
+  # Mariano is not named in this article; the comment is attributed to LinkedIn. Do not present it as a quote from him.
+  summary: "On Britain's fading appeal for European expatriates around Brexit, citing LinkedIn member-migration data."
+
+- title: "Wages rise to attract British workers"
+  outlet: "The Telegraph"
+  date: 2019-05-13
+  url: https://www.telegraph.co.uk/business/2019/05/13/wages-rise-attract-british-workers2/
+  archive_url: https://web.archive.org/web/20220921205345/https://www.telegraph.co.uk/business/2019/05/13/wages-rise-attract-british-workers2/
+  language: English
+  summary: "LinkedIn research on falling EU interest in UK jobs pushing wages up. Quoted on employers turning to domestic and previously overlooked groups of workers."
+
+- title: "Britons Get Better Pay, Benefits as EU Workers Shun U.K. Jobs"
+  outlet: "Bloomberg"
+  date: 2019-05-12
+  url: https://www.bloomberg.com/news/articles/2019-05-12/britons-see-better-pay-benefits-as-eu-workers-shun-u-k-jobs
+  archive_url: https://web.archive.org/web/20230507174930/https://www.bloomberg.com/news/articles/2019-05-12/britons-see-better-pay-benefits-as-eu-workers-shun-u-k-jobs
+  language: English
+  summary: "LinkedIn findings that UK employers were raising pay and perks as fewer EU jobseekers came. Quoted cautioning that the pattern could later strain firms facing skills gaps."
+  featured: true
+
+- title: "CSO revises State’s unemployment rate up to 6.1%"
+  outlet: "The Irish Times"
+  date: 2017-12-05
+  url: https://www.irishtimes.com/business/economy/cso-revises-state-s-unemployment-rate-up-to-6-1-1.3316343
+  language: English
+  summary: "On a statistical revision that lifted Ireland's jobless rate. Quoted on the continuing underlying decline and how Ireland compares with southern European economies."
+
+- title: "Job Searches brexodus and Indeed on BBC Breakfast"
+  outlet: "BBC Breakfast"
+  date: 2017-10-01
+  url: https://youtu.be/nE_44YM-_Os
+  language: English
+
+- title: "The top nine jobs of the future – will you be employed?"
+  outlet: "Independent.ie"
+  date: 2017-05-25
+  url: https://www.independent.ie/business/technology/news/the-top-nine-jobs-of-the-future-will-you-be-employed-35751859.html
+  archive_url: https://web.archive.org/web/20170606204407/http://www.independent.ie/business/technology/news/the-top-nine-jobs-of-the-future-will-you-be-employed-35751859.html
+  language: English
+  summary: "Nine occupations Indeed expected to stay in demand. Quoted on Ireland's appeal for cyber-security talent, the value of STEM study and short intensive training courses."
+
+- title: "The number of EU citizens looking for work in Britain is collapsing as Article 50 looms"
+  outlet: "Business Insider"
+  date: 2017-03-27
+  url: https://www.businessinsider.com/indeed-com-fall-eu-citizens-looking-for-work-britain-2017-3
+  language: English
+  summary: "Indeed data showed a marked fall in EU-based searches for British jobs before Article 50. Quoted on what fewer EU workers would mean for UK employers."
+
+- title: "UK job vacancies fall on Brexit worries, higher minimum wage"
+  outlet: "Reuters"
+  date: 2016-05-17
+  url: https://www.reuters.com/article/uk-britain-economy-employment-idUKKCN0Y72D9
+  archive_url: https://web.archive.org/web/20160517154314/http://uk.reuters.com/article/uk-britain-economy-employment-idUKKCN0Y80I5
+  language: English
+  summary: "An Indeed survey showed a sharp April drop in British job openings. Quoted attributing it to referendum uncertainty, slower growth and higher wage costs."
+
+- title: "It’s one-way traffic for EU migrants and Britain"
+  outlet: "The Times"
+  date: 2016-04-05
+  url: https://www.thetimes.co.uk/edition/business/britain-on-the-receiving-end-of-one-way-traffic-for-eu-migrants-75jdf2qlx
+  archive_url: https://web.archive.org/web/20200110105111/https://www.thetimes.co.uk/edition/business/britain-on-the-receiving-end-of-one-way-traffic-for-eu-migrants-75jdf2qlx
+  language: English
+  summary: "Indeed research showed strong interest among EU jobseekers in working in Britain. Quoted on Britons' comparatively low appetite for jobs elsewhere in Europe."
+  featured: true

@@ -1,0 +1,70 @@
+---
+title: "Media and speaking"
+description: "Selected press coverage, broadcast appearances and events, plus bios and a headshot for organizers."
+body-classes: wide
+aliases:
+  - /home/commentary-media-mentions
+  - /home/events
+listing:
+  - id: selected
+    contents: data/media.yml
+    include:
+      featured: true
+    sort: "date desc"
+    date-format: iso
+    template: _templates/media-selected.ejs
+  - id: rest
+    contents: data/media.yml
+    exclude:
+      featured: true
+    sort: "date desc"
+    date-format: iso
+    page-size: 500
+    template: _templates/media-rest.ejs
+  - id: events
+    contents: data/events.yml
+    sort: "date desc"
+    date-format: iso
+    template: _templates/events.ejs
+---
+
+## Selected coverage
+
+::: {.measure}
+::: {#selected}
+:::
+
+::: {#rest}
+:::
+:::
+
+## Speaking and events
+
+::: {#events}
+:::
+
+## For organizers
+
+::: {.measure}
+**Short bio**
+
+::: {.bio-box}
+Mariano Mamertino is a senior economist at the Burning Glass Institute, where he delivers economic research on jobs, education and skills. He was previously the economist in Amazon's Global Talent Intelligence team, Lead EMEA Economist at LinkedIn and EMEA Economist at Indeed. He holds degrees in economics from Bocconi University.
+:::
+
+**Long bio**
+
+::: {.bio-box}
+Mariano Mamertino is a senior economist at the Burning Glass Institute, a think-tank active at the intersection of learning and work. His focus is on delivering economic research on jobs, education and skills, and he regularly collaborates with educators, employers and policymakers to test and implement research-driven solutions aimed at promoting mobility, opportunity and equity in the labor market.
+
+Before joining the non-profit sector, he worked as an economist and data scientist in big tech companies, with stints in academia and international organizations. He was the economist embedded in the Global Talent Intelligence team at Amazon, where he advised leaders on how to better prepare for and navigate labor market challenges. Earlier, he was Lead EMEA Economist in LinkedIn's Economic Graph team, EMEA Economist at Indeed in Dublin, Research Fellow at Central European University in Budapest and Junior Research Officer at the International Labour Organization in Geneva. He holds a B.S. and an M.S. in Economics from Bocconi University.
+:::
+
+[Download headshot (JPG)](assets/img/mariano-mamertino-headshot-full.jpg){.button-link download="mariano-mamertino.jpg"}
+:::
+
+## Commentary archive
+
+::: {.measure}
+Between 2020 and 2022 I wrote short monthly notes on labour market data releases for the UK, the US, the EU and Italy. They are kept in the [commentary archive](writing/archive/index.qmd).
+:::

@@ -1,0 +1,9 @@
+/*-- scss:defaults --*/
+// Dark palette. Contrast against $body-bg: text 14.7, muted 7.7, accent 8.9 (WCAG AA needs 4.5).
+$body-bg: #131518;
+$body-color: #e9e6df;
+$mm-surface: #1c1f24;
+$mm-muted: #a4a9b1;
+$mm-rule: #33373e;
+$mm-accent: #f2a27c;
+$link-color: $mm-accent;

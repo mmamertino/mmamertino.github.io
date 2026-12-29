@@ -1,0 +1,12 @@
+_archive/
+_site/
+.quarto/
+/.luarc.json
+.update-report.md
+website-rebuild-instructions.md
+*.Rproj.user
+.Rhistory
+
+/.quarto/
+**/*.quarto_ipynb
+.claude/

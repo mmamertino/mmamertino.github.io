@@ -1,0 +1,45 @@
+---
+title: "About"
+description: "Mariano Mamertino is a senior economist at the Burning Glass Institute. Career, education and CV."
+aliases:
+  - /home/curriculum-vitae
+---
+
+::: {.about-head}
+![](assets/img/mariano-mamertino-headshot.jpg){fig-alt="Portrait of Mariano Mamertino, smiling, in a dark blue shirt, outdoors." width=720 height=865}
+
+::: {.about-intro}
+I currently work as a senior economist at the [Burning Glass Institute](https://www.burningglassinstitute.org/), a think-tank active at the intersection of learning and work. My focus is on delivering economic research on jobs, education, and skills. I also regularly collaborate with educators, employers, and policymakers to test and implement research-driven solutions aimed at promoting mobility, opportunity, and equity in the labor market.
+
+[Download my CV (PDF)](assets/cv/mariano-mamertino-cv.pdf){.button-link}
+:::
+:::
+
+Before joining the non-profit sector, I had the opportunity to work as an economist and data scientist in big tech companies, and to do stints in academia and international organizations as well. I was the economist embedded in the Global Talent Intelligence team at Amazon, where I advised leaders on how to better prepare for and navigate labor market challenges. Before joining Amazon, I was the Lead EMEA Economist in LinkedIn's Economic Graph team, EMEA Economist at Indeed in Dublin, Research Fellow at Central European University in Budapest, and Junior Research Officer at the International Labour Organization (ILO) in Geneva. I hold a B.S. and a M.S. in Economics from Bocconi University.
+
+## A little bit about my career so far
+
+As an economist at the Burning Glass Institute, my focus is on delivering economic research on jobs, education, and skills. I also regularly collaborate with educators, employers, and policymakers to test and implement research-driven solutions aimed at promoting mobility, opportunity, and equity in the labor market.
+
+In my latest corporate role working for Amazon, I was the economist embedded in the global talent intelligence function. My job was to provide at scale data-driven insights that can help Amazon’s business and HR leaders better prepare for the labor market challenges and opportunities we expect over the one- to two-year horizon.
+
+Before that, as the Lead EMEA Economist at LinkedIn between 2018 and 2022, I was part of the macroeconomic unit headed by the company’s chief economist and tasked with providing trusted advice to the senior leadership team on the global economic and labor market outlook. I also led a number of research partnerships with prominent policy stakeholders, including the OECD, the World Bank, the European Central Bank, and the Inter-American Development Bank. The global scope of this role gave me the chance to deepen my expertise of international data sources and to sharpen my ability to tease out the most relevant trends for different markets and regions across the world.
+
+During my time at Indeed (2015-2018), I was the leading EMEA economist in charge of delivering and scaling up the company’s economic research across markets in the region. This was a multi-year cross-functional effort that consistently delivered engagements with prominent thought leaders and top-tier media and, for the first time, cemented Indeed’s position as a credible voice in the labor market conversation in Europe.
+
+Before joining the private sector in 2015, I worked as a researcher at the International Labour Organization and at Central European University, contributing to flagship publications (such as the World of Work Report) and studying key labor market and macro trends (e.g., skill mismatch, premature de-industrialization).
+
+## Education
+
+```{=html}
+<table class="cv-table">
+  <tr><td>2009–2012</td><td><strong>Bocconi University</strong>, Milan<br>M.Sc. in Economics and Social Sciences</td></tr>
+  <tr><td>Spring 2011</td><td><strong>Boston University</strong>, Boston<br>MA Economics, exchange program</td></tr>
+  <tr><td>2006–2009</td><td><strong>Bocconi University</strong>, Milan<br>B.Sc. of Economics and Social Sciences</td></tr>
+  <tr><td>Fall 2008</td><td><strong>University of Victoria</strong>, Victoria BC<br>BA of Economics, exchange program</td></tr>
+</table>
+```
+
+## Contact
+
+[Email](mailto:mariano.mamertino@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mamertino) · [Bluesky](https://bsky.app/profile/mmamertino.bsky.social) · [X](https://twitter.com/mmamertino)

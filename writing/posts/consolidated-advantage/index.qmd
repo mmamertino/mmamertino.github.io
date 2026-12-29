@@ -1,0 +1,26 @@
+---
+title: "Wage inequality and the rise of the \"consolidated advantage\" (paper review)"
+date: 2021-04-12
+description: "A review of a working paper by Nathan Wilmers and Clem Aeppli, which finds that high-paying jobs increasingly cluster in high-paying firms."
+image: /assets/img/cards/consolidated-advantage.png
+---
+
+Wage inequality in most advanced economies has risen persistently since the 1980s. A thought-provoking [new working paper](https://equitablegrowth.org/working-papers/consolidated-advantage-new-organizational-dynamics-of-wage-inequality/) by Nathan Wilmers (an assistant professor at the MIT Sloan School of Management) and Clem Aeppli (a Sociology PhD student at Harvard) contributes to our understanding of this trend by looking at the problem from a novel perspective.
+
+Instead of focusing on either jobs or workplaces in isolation, the researchers looked at changes in both what workers do and what type of firms employ them. Using data from the US for the period 1999-2017, they find that increasing wage inequality occurred not because of changing pay-offs to where one works or to what one does at work, but because the correlation between a worker's occupation and whether the firm they work for pays more or less than average has increased significantly – a phenomenon they dub "consolidated inequality."
+
+**Crucially, they point to an increasing sorting of high paying jobs in firms that pay above average (think software engineers in tech companies) and of low paying ones in firms that pay less than average (cleaners in janitorial services contractors, for example)**. According to their estimates, this accounts for two-thirds of increased wage inequality in the US since 1999. Even those who have been casually following this debate in the news or elsewhere will be able to point to a handful of big labor market shifts that are often called out when it comes to wage inequality. We can list such common explanations mainly under two groups: those explaining the increase or fall in wages over time according to the type of job a worker does (their occupation) and those explaining the increase or fall in wages according to the type of company where a worker is employed:
+
+Set 1 - explaining a higher or lower wage according to what one does
+
+- **Skill-biased technological change** (SBTC): technological progress that disproportionally favors skilled workers, increasing demand for them and their wage premiums.
+- **Automation**: computers and machines replacing workers in jobs with a higher prevalence of routine tasks, decreasing demand for them.
+
+Set 2 - explaining a higher or lower wage according to where one works
+
+- **Polarization**: the expansion of both low- and high-paid jobs (mainly in the service sector) at the expense of those jobs in the middle of the distribution (often in manufacturing), inevitably linked to long-term trends such as automation and globalization. This is also referred to as "hollowing out of the middle".
+- **Outsourcing and workplace fissure**: the contracting out of those jobs that are not considered "core" for the business to other firms (based at home or abroad) that specialize in providing those services.
+- **Loss of workers' bargaining power**: due to shifts such as the decline of unions and the dominance of a particular employer in a specific location (what economists cryptically refer to as "monopsony").
+- **Superstar firms**: the rise of extremely successful firms that pay disproportionately high wages.
+
+The research shows that the contribution to wage inequality due to either changes to occupation pay-offs (Set 1) or changes to workplace pay-offs (Set 2) have stayed roughly constant over the past 20 years. What has increased is their combined effect: **highly paid occupations have become more likely to be located at high-paying companies, while poorly paid occupations have increasingly clustered in low-paying firms, leading to a consolidation of workplace and occupation inequalities.**

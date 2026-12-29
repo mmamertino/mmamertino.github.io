@@ -1,0 +1,6 @@
+# Applies to every post in this folder.
+author: "Mariano Mamertino"
+date-format: "D MMMM YYYY"
+title-block-style: default
+filters:
+  - ../../_filters/article-jsonld.lua

@@ -1,0 +1,25 @@
+```{=html}
+<%
+const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+const parts = (d) => { const s = d instanceof Date ? d.toISOString() : String(d ?? ""); const m = s.match(/(\d{4})-(\d{2})-(\d{2})/); return m ? { y: +m[1], m: +m[2], d: +m[3] } : null; };
+const showDate = (item) => { const p = parts(item.date); if (!p) return ""; if (item.date_precision === "year") return `${p.y}`; if (item.date_precision === "month") return `${MONTHS[p.m - 1]} ${p.y}`; return `${p.d} ${MONTHS[p.m - 1]} ${p.y}`; };
+const isoDate = (item) => { const p = parts(item.date); return p ? `${p.y}-${String(p.m).padStart(2, "0")}-${String(p.d).padStart(2, "0")}` : ""; };
+const year = (item) => (parts(item.date) || {}).y;
+const THEMES = { "ai-entry-level": "AI and entry-level work", "skills-mobility": "Skills and mobility", "migration-job-search": "Migration and job search", "other": "Other" };
+const TYPES = { "report": "Report", "journal-article": "Journal article", "working-paper": "Working paper" };
+const joinNames = (a) => a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1];
+const authorLine = (item) => joinNames((item.authors || []).map((n) => n === "Mariano Mamertino" ? `<strong>${esc(n)}</strong>` : esc(n)));
+%>
+<ul class="featured">
+<% for (const item of items) { %>
+  <li>
+    <div class="kicker"><%= esc(THEMES[item.theme] || "Research") %> · <%= showDate(item) %></div>
+    <h3><a href="<%= esc(item.url) %>"><%= esc(item.title) %></a></h3>
+    <p class="finding"><%= esc(item.key_finding) %></p>
+    <% if (item.chart) { %><figure><img src="<%= esc(item.chart) %>" alt="<%= esc(item.chart_alt) %>" loading="lazy" width="720" height="450"></figure><% } %>
+    <p class="more-link" style="margin-top:auto"><a href="<%= esc(item.url) %>">Read the report<span class="visually-hidden">: <%= esc(item.title) %></span></a><% if (item.pdf) { %> · <a href="<%= esc(item.pdf) %>">PDF<span class="visually-hidden">: <%= esc(item.title) %></span></a><% } %></p>
+  </li>
+<% } %>
+</ul>
+```

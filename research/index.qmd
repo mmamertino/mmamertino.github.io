@@ -1,0 +1,49 @@
+---
+title: "Research"
+description: "Reports and papers on AI and entry-level work, skills and mobility, and migration and job search."
+body-classes: wide
+aliases:
+  - /home/publications
+listing:
+  - id: authored
+    contents: ../data/publications.yml
+    include:
+      role: author
+    sort: "date desc"
+    date-format: iso
+    page-size: 200
+    template: ../_templates/publications.ejs
+  - id: contributed
+    contents: ../data/publications.yml
+    include:
+      role: contributor
+    sort: "date desc"
+    date-format: iso
+    page-size: 200
+    template: ../_templates/publications.ejs
+---
+
+```{=html}
+<fieldset class="theme-filter">
+  <legend>Theme</legend>
+  <input type="radio" name="theme" id="theme-all" checked><label for="theme-all">All</label>
+  <input type="radio" name="theme" id="theme-ai-entry-level"><label for="theme-ai-entry-level">AI and entry-level work</label>
+  <input type="radio" name="theme" id="theme-skills-mobility"><label for="theme-skills-mobility">Skills and mobility</label>
+  <input type="radio" name="theme" id="theme-migration-job-search"><label for="theme-migration-job-search">Migration and job search</label>
+  <input type="radio" name="theme" id="theme-other"><label for="theme-other">Other</label>
+</fieldset>
+```
+
+## Author
+
+::: {#authored}
+:::
+
+## Contributor
+
+Reports published by an institution, to which I contributed.
+
+::: {#contributed}
+:::
+
+Academic papers are also listed on [IDEAS/RePEc](https://ideas.repec.org/f/pma2415.html).

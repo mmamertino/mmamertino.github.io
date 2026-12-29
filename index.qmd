@@ -1,0 +1,81 @@
+---
+pagetitle: "Mariano Mamertino, economist"
+description: "Mariano Mamertino is a senior economist at the Burning Glass Institute. Research on jobs, education and skills."
+title-block-style: none
+body-classes: wide
+aliases:
+  - /home
+listing:
+  - id: featured
+    contents: data/publications.yml
+    include:
+      featured: true
+    sort: "date desc"
+    date-format: iso
+    template: _templates/featured.ejs
+  - id: latest
+    contents:
+      - data/publications.yml
+      - data/media.yml
+      - "writing/posts/*/index.qmd"
+    sort: "date desc"
+    max-items: 3
+    date-format: iso
+    template: _templates/latest.ejs
+include-in-header:
+  text: |
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Mariano Mamertino",
+      "jobTitle": "Senior Economist",
+      "worksFor": { "@type": "Organization", "name": "Burning Glass Institute", "url": "https://www.burningglassinstitute.org/" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Bocconi University" },
+      "knowsAbout": ["Labor economics", "Jobs", "Education", "Skills"],
+      "url": "https://mmamertino.github.io/",
+      "image": "https://mmamertino.github.io/assets/img/mariano-mamertino-headshot.jpg",
+      "sameAs": [
+        "https://www.linkedin.com/in/mamertino",
+        "https://bsky.app/profile/mmamertino.bsky.social",
+        "https://twitter.com/mmamertino",
+        "https://ideas.repec.org/f/pma2415.html"
+      ]
+    }
+    </script>
+---
+
+::: {.hero}
+::: {.intro}
+# Mariano Mamertino
+
+[Economist. I study jobs, education and skills.]{.tagline}
+
+::: {.bio}
+I currently work as a senior economist at the [Burning Glass Institute](https://www.burningglassinstitute.org/), a think-tank active at the intersection of learning and work. Before joining the non-profit sector, I had the opportunity to work as an economist and data scientist in big tech companies, and to do stints in academia and international organizations as well.
+:::
+
+<ul class="contact-links">
+<li><a href="mailto:mariano.mamertino@gmail.com">Email</a></li>
+<li><a href="https://www.linkedin.com/in/mamertino" rel="me">LinkedIn</a></li>
+<li><a href="https://bsky.app/profile/mmamertino.bsky.social" rel="me">Bluesky</a></li>
+<li><a href="https://twitter.com/mmamertino" rel="me">X</a></li>
+</ul>
+:::
+
+::: {.portrait}
+![](assets/img/mariano-mamertino-headshot.jpg){fig-alt="Portrait of Mariano Mamertino, smiling, in a dark blue shirt, outdoors." width=720 height=865}
+:::
+:::
+
+## Featured research
+
+::: {#featured}
+:::
+
+[All research](research/index.qmd){.more-link}
+
+## Latest
+
+::: {#latest}
+:::

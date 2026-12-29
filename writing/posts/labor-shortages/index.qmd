@@ -1,0 +1,20 @@
+---
+title: "How strong is the case for labor shortages?"
+date: 2021-05-26
+description: "As economies reopened in 2021, claims of worker shortages grew louder. The evidence was mixed, and most of the likely drivers looked temporary."
+image: /assets/img/cards/labor-shortages.png
+---
+
+As economies have started to reopen in recent weeks –with the hospitality and leisure sectors at the forefront– claims of workers' shortages on both sides of the Atlantic got louder. This is happening even as unemployment remains on average between 1 and 2pp above pre-pandemic levels and employment remains depressed (not to mention the millions of workers still furloughed in Europe). What should we make of this?
+
+**For starters, the jury is probably still out.**
+
+- The US is the market where the case for labor shortages seems strongest. As the BLS jobs report came in with a disappointing 266k gain instead of the 1m expected last month, the temptation to point to labor shortages was strong. The JOLTS report, released later in the month, showing a record ratio of open jobs to hires definitely added fuel to the fire. The reality, though, is that it’s hard to make any claims based on just one or two months of data. The signals the US data is sending are both in support of employers having trouble getting workers (ie rising hours worked and wages in leisure and hospitality; surging vacancies), but also against this view (ie a 430K net increase in labor force participation; volatile jobless claims).
+- In the UK the evidence seems even more mixed, as the latest employment data pointed to strong hiring with the sharpest increase in payrolls since the pandemic began on one hand, but also to a slight rise in the number of inactive people on the other. On top of that, once stripped out of compositional effects (ie the decrease in the share of low-paid employees), wage growth remains unimpressive, providing further evidence that the risk of a "hot" summer for the UK labor market remains low (to paraphrase The Economist).
+- Eurozone economies are at an even earlier stage of the reopening and their case for labor shortages is probably the weakest. Employment in the euro area fell by 0.3% in the first quarter as 5m workers remained furloughed in France and Germany alone. Unemployment is actually expected to increase as furloughs start to be tapered.
+
+**Even if further data will make the case for labor shortages stronger, there are reasons to believe that most of its drivers are temporary.**
+
+- Many workers moved during the pandemic, meaning that potential workers may now be in the wrong parts of the country (or back to the EU when it comes to the UK) and unable to fill open vacancies. Full reopening and slightly higher wages should realign this imbalance in a relatively short time.
+- Generous unemployment benefits and furlough schemes that may be keeping workers idle or tied to jobs bound to disappear are going to be tapered soon.
+- Health concerns and childcare issues that may be keeping people out of the workforce should become less relevant as vaccine rollouts continue at pace and lockdowns are fully lifted.

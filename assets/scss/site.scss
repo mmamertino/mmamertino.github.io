@@ -1,0 +1,225 @@
+/*-- scss:defaults --*/
+// Shared by the light and dark themes. Colours come from light.scss / dark.scss.
+// System font stacks only: no web-font downloads, so no third-party requests.
+$font-family-serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+$font-family-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$font-family-base: $font-family-serif;
+$headings-font-family: $font-family-serif;
+$headings-font-weight: 600;
+$font-size-root: 18px;
+$line-height-base: 1.6;
+$navbar-bg: $body-bg;
+$navbar-fg: $body-color;
+$navbar-hl: $mm-accent;
+$footer-bg: $body-bg;
+$footer-fg: $mm-muted;
+$link-decoration: underline;
+
+/*-- scss:rules --*/
+:root {
+  --mm-surface: #{$mm-surface};
+  --mm-muted: #{$mm-muted};
+  --mm-rule: #{$mm-rule};
+  --mm-accent: #{$mm-accent};
+  --mm-sans: #{$font-family-sans-serif};
+  --mm-page: 68rem;   // overall page width
+  --mm-measure: 42rem; // comfortable line length for running text
+}
+
+// ---------- page frame ----------
+body { text-rendering: optimizeLegibility; }
+
+.navbar {
+  border-bottom: 1px solid var(--mm-rule);
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+  font-family: var(--mm-sans);
+}
+.navbar > .navbar-container,
+#quarto-content,
+.nav-footer {
+  max-width: var(--mm-page);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+.navbar-brand { font-family: $font-family-serif; font-weight: 600; font-size: 1.2rem; letter-spacing: -0.005em; }
+.navbar .nav-link { font-size: 0.9rem; }
+.navbar .nav-link.active { text-decoration: underline; text-decoration-color: var(--mm-accent); text-underline-offset: 0.45em; text-decoration-thickness: 2px; }
+.navbar-toggler { border-color: var(--mm-rule); }
+
+#quarto-content { padding-top: 2.5rem; padding-bottom: 4rem; display: block; }
+main.content { max-width: var(--mm-measure); margin: 0; padding: 0; }
+body.wide main.content { max-width: none; }
+
+.nav-footer {
+  border-top: 1px solid var(--mm-rule);
+  font-family: var(--mm-sans);
+  font-size: 0.8rem;
+  padding-top: 1.25rem;
+  padding-bottom: 2rem;
+}
+// Quarto sets its own footer padding with a more specific rule; match the page frame instead
+footer.footer .nav-footer { padding-left: 1.25rem; padding-right: 1.25rem; }
+.nav-footer .nav-footer-left, .nav-footer .nav-footer-right { padding: 0; }
+.nav-footer .nav-footer-center { display: none; }
+
+// Visible keyboard focus everywhere
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible, label:focus-visible {
+  outline: 2px solid var(--mm-accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+input[type="radio"]:focus-visible + label { outline: 2px solid var(--mm-accent); outline-offset: 2px; }
+
+// ---------- type ----------
+h1, .h1 { font-size: 2.3rem; line-height: 1.15; letter-spacing: -0.015em; margin-top: 0; }
+h2, .h2 { font-size: 1.45rem; line-height: 1.25; margin-top: 3rem; margin-bottom: 1rem; border: 0; padding: 0; }
+h3, .h3 { font-size: 1.15rem; line-height: 1.3; margin-top: 2rem; }
+#title-block-header { margin-bottom: 2rem; }
+#title-block-header .title { margin-bottom: 0.5rem; }
+#title-block-header .description, .lede { font-size: 1.15rem; color: var(--mm-muted); max-width: var(--mm-measure); }
+.quarto-title-meta { font-family: var(--mm-sans); font-size: 0.8rem; color: var(--mm-muted); }
+a { text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+p, li { hanging-punctuation: first; }
+img { max-width: 100%; height: auto; }
+figure { margin: 2rem 0; }
+figcaption, .figure-caption { font-family: var(--mm-sans); font-size: 0.8rem; color: var(--mm-muted); text-align: left; }
+hr { border-color: var(--mm-rule); opacity: 1; margin: 3rem 0; }
+
+.kicker, .meta {
+  font-family: var(--mm-sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--mm-muted);
+}
+.meta { text-transform: none; letter-spacing: 0; font-size: 0.8rem; }
+.more-link { font-family: var(--mm-sans); font-size: 0.9rem; }
+
+// Quarto wraps listings in its own grid classes; reset them so templates control layout.
+.quarto-listing { margin: 0; padding: 0; }
+.quarto-listing-container-custom { margin: 0; }
+.plain-list { list-style: none; margin: 0; padding: 0; }
+
+// ---------- home ----------
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 15rem;
+  gap: 3rem;
+  align-items: start;
+  padding-bottom: 1rem;
+}
+.hero h1 { font-size: 2.9rem; margin-bottom: 0.75rem; }
+.hero .tagline { font-size: 1.3rem; line-height: 1.4; margin-bottom: 1.25rem; max-width: 34rem; }
+.hero .bio { max-width: 36rem; color: var(--mm-muted); }
+.hero img { border-radius: 4px; width: 100%; }
+.contact-links { list-style: none; padding: 0; margin: 1.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; font-family: var(--mm-sans); font-size: 0.9rem; }
+
+.featured { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem; margin: 0; padding: 0; list-style: none; }
+.featured > li { border-top: 2px solid var(--mm-accent); padding-top: 1rem; display: flex; flex-direction: column; }
+.featured h3 { font-size: 1.35rem; margin: 0.35rem 0 0.6rem; }
+.featured h3 a { color: inherit; text-decoration: none; }
+.featured h3 a:hover { text-decoration: underline; text-decoration-color: var(--mm-accent); }
+.featured .finding { font-size: 1.02rem; }
+.featured figure { margin: 0.5rem 0 1rem; }
+.featured figure img { width: 100%; border: 1px solid var(--mm-rule); border-radius: 4px; background: #fff; }
+
+.latest > li { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 1rem; padding: 0.9rem 0; border-top: 1px solid var(--mm-rule); }
+.latest > li:last-child { border-bottom: 1px solid var(--mm-rule); }
+.latest .what { font-size: 1.05rem; }
+.latest .what a { color: inherit; text-decoration-color: var(--mm-rule); }
+.latest .what a:hover { text-decoration-color: var(--mm-accent); }
+
+// ---------- research ----------
+.theme-filter { border: 0; padding: 0; margin: 0 0 2rem; font-family: var(--mm-sans); font-size: 0.85rem; display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.theme-filter legend { float: left; width: auto; margin: 0 0.5rem 0 0; font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--mm-muted); }
+// The radio stays focusable for keyboards and screen readers but is visually replaced by its label.
+.theme-filter input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.theme-filter label { border: 1px solid var(--mm-rule); border-radius: 999px; padding: 0.3rem 0.85rem; cursor: pointer; }
+.theme-filter label:hover { border-color: var(--mm-accent); }
+.theme-filter input:checked + label { background: var(--mm-accent); border-color: var(--mm-accent); color: $body-bg; }
+
+// Filtering needs no JavaScript: the checked radio hides entries from other themes.
+@each $t in ai-entry-level, skills-mobility, migration-job-search, other {
+  body:has(#theme-#{$t}:checked) .pub:not([data-theme="#{$t}"]) { display: none; }
+  // hide a whole section (heading included) when the chosen theme leaves it empty
+  body:has(#theme-#{$t}:checked) section.level2:has(.pub):not(:has(.pub[data-theme="#{$t}"])) { display: none; }
+}
+
+.pubs > li { padding: 1.4rem 0; border-top: 1px solid var(--mm-rule); max-width: 48rem; }
+.pubs .citation { margin: 0.3rem 0 0.5rem; }
+.pubs .citation .title { font-weight: 600; }
+.pubs .takeaway { margin: 0 0 0.5rem; color: var(--mm-muted); }
+.link-row { font-family: var(--mm-sans); font-size: 0.85rem; display: flex; flex-wrap: wrap; gap: 0.3rem 1.2rem; margin: 0; padding: 0; list-style: none; }
+
+// ---------- media ----------
+.media-selected > li { padding: 1.2rem 0; border-top: 1px solid var(--mm-rule); }
+.media-selected .headline { font-size: 1.1rem; font-weight: 600; margin: 0.2rem 0 0.3rem; }
+.media-selected .headline a, .media-rest a { color: inherit; text-decoration-color: var(--mm-rule); }
+.media-selected .headline a:hover, .media-rest a:hover { text-decoration-color: var(--mm-accent); }
+.media-selected p { margin: 0; color: var(--mm-muted); }
+details.collapsed-list { border-top: 1px solid var(--mm-rule); border-bottom: 1px solid var(--mm-rule); padding: 0.9rem 0; margin-top: 2rem; }
+details.collapsed-list > summary { cursor: pointer; font-family: var(--mm-sans); font-size: 0.95rem; }
+details.collapsed-list h3 { font-family: var(--mm-sans); font-size: 0.8rem; letter-spacing: 0.06em; color: var(--mm-muted); margin: 1.5rem 0 0.4rem; }
+.media-rest > li { padding: 0.35rem 0; }
+
+.events { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem; list-style: none; padding: 0; margin: 0; }
+.events img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; }
+.events .name { font-weight: 600; margin: 0.6rem 0 0.1rem; line-height: 1.3; }
+
+.bio-box { background: var(--mm-surface); border-radius: 4px; padding: 1.25rem 1.5rem; margin: 1rem 0 1.5rem; }
+.bio-box p:last-child { margin-bottom: 0; }
+
+// ---------- writing ----------
+.post-list > li { padding: 1.4rem 0; border-top: 1px solid var(--mm-rule); }
+.post-list h2 { font-size: 1.35rem; margin: 0.25rem 0 0.4rem; }
+.post-list h2 a { color: inherit; text-decoration: none; }
+.post-list h2 a:hover { text-decoration: underline; text-decoration-color: var(--mm-accent); }
+.post-list p { margin: 0; color: var(--mm-muted); }
+.archive-note { font-family: var(--mm-sans); font-size: 0.85rem; background: var(--mm-surface); border-left: 3px solid var(--mm-accent); padding: 0.8rem 1rem; border-radius: 0 4px 4px 0; margin: 1.5rem 0 2.5rem; }
+.archive h3 { border-top: 1px solid var(--mm-rule); padding-top: 1.5rem; margin-top: 2.5rem; }
+.archive h3 + p em:only-child { font-family: var(--mm-sans); font-size: 0.8rem; color: var(--mm-muted); font-style: normal; }
+
+// ---------- about ----------
+.about-head { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 2rem; align-items: start; }
+.about-head img { border-radius: 4px; }
+.button-link { display: inline-block; font-family: var(--mm-sans); font-size: 0.9rem; border: 1px solid var(--mm-accent); border-radius: 4px; padding: 0.45rem 1rem; text-decoration: none; }
+.button-link:hover { background: var(--mm-accent); color: $body-bg; }
+.cv-table { width: 100%; border-collapse: collapse; }
+// Pandoc writes equal column widths inline; let the date column size itself instead
+.cv-table col { width: auto !important; }
+.cv-table td { vertical-align: top; padding: 0.5rem 0; border-top: 1px solid var(--mm-rule); }
+.cv-table td:first-child { font-family: var(--mm-sans); font-size: 0.8rem; color: var(--mm-muted); width: 8.5rem; padding-top: 0.7rem; }
+
+// ---------- small screens ----------
+@media (max-width: 767.98px) {
+  h1, .h1 { font-size: 1.9rem; }
+  .hero { grid-template-columns: 1fr; gap: 1.5rem; }
+  .hero h1 { font-size: 2.2rem; }
+  .hero .portrait { order: -1; max-width: 9rem; }
+  .featured { grid-template-columns: 1fr; }
+  .events { grid-template-columns: 1fr; }
+  .latest > li { grid-template-columns: 1fr; gap: 0.15rem; }
+  .about-head { grid-template-columns: 1fr; }
+  .about-head img { max-width: 9rem; }
+  #quarto-content { padding-top: 1.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+.measure { max-width: var(--mm-measure); }
+
+// Phone header: full name on the left, menu button on the right.
+// Quarto centres the name and truncates it by default.
+@media (max-width: 767.98px) {
+  .navbar .navbar-brand-container { order: 0; margin-left: 0 !important; margin-right: auto !important; max-width: none; flex: 1 1 auto; }
+  .navbar .navbar-brand { font-size: 1.05rem; overflow: visible; }
+  .navbar .quarto-navbar-tools { order: 1; }
+  .navbar .navbar-toggler { order: 2; margin-left: 0.5rem; margin-right: 0; }
+}
+
+// The header's own side padding would push the name out of line with the page text
+nav.navbar { padding-left: 0 !important; padding-right: 0 !important; }

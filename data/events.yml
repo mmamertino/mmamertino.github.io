@@ -1,0 +1,28 @@
+# Events and broadcast appearances shown on the Media and speaking page.
+# One entry per event. `date` is the day of the event. `photo` is optional.
+#
+# - title: "Name of the session or programme"
+#   venue: "Organizer, city"
+#   date: 2019-10-10
+#   url: https://example.org/programme        # optional
+#   photo: assets/img/event-file-name.jpg     # optional
+#   photo_alt: "What the photo shows"
+
+- title: 'DG ECFIN on "Digitalisation in a low growth environment"'
+  venue: "European Commission, Brussels"
+  date: 2019-10-10
+  photo: assets/img/event-european-commission-2019.jpg
+  photo_alt: "Mariano Mamertino speaking at a European Commission meeting table, behind a name plate, with other participants beside him."
+
+- title: "BBC Breakfast"
+  venue: "BBC"
+  date: 2017-10-01
+  url: https://youtu.be/nE_44YM-_Os
+  photo: assets/img/event-bbc-breakfast-2017.jpg
+  photo_alt: "Mariano Mamertino interviewed on a London street for BBC Breakfast; the caption identifies him as from the Indeed.com jobs website."
+
+- title: "BBC World"
+  venue: "BBC World News, Business Live"
+  date: 2016-09-14
+  photo: assets/img/event-bbc-world-2016.jpg
+  photo_alt: "A television showing Mariano Mamertino in the BBC World News Business Live studio; the caption identifies him as from Indeed."

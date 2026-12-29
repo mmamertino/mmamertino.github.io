@@ -1,0 +1,234 @@
+# Research shown on the Research page and, for `featured: true`, on the home page.
+# Every fact about a publication lives here and nowhere else.
+#
+# Fields
+#   title, subtitle   As shown on the publication's landing page.
+#   authors           Full list, in published order, names as published.
+#   date              Publication date. If only the month or year is known, use the 1st
+#                     and set date_precision to month or year.
+#   type              report | journal-article | working-paper
+#   venue             Publisher, or journal with volume and pages.
+#   role              author | contributor
+#   role_note         Optional. How the contribution is credited.
+#   theme             ai-entry-level | skills-mobility | migration-job-search | other
+#   url               Landing page.   url_label: optional link text (default "Landing page").
+#   pdf               Direct PDF, if openly available.
+#   more_links        Optional list of {label, url}.
+#   takeaway          One sentence, in our own words.
+#   featured          true puts it on the home page; then also give key_finding,
+#                     chart and chart_alt (charts are made by scripts/charts.R).
+
+- title: "Fewer Rungs, New Bridges"
+  subtitle: "How AI is narrowing the first rung of office careers – and opening new routes between jobs for those who can reach them"
+  authors: [Harry Carr, Erik Leiden, Dan Restuccia, Matt Sigelman, Mariano Mamertino, Gaius Ahamide]
+  date: 2026-11-01
+  date_precision: month
+  type: report
+  venue: "Burning Glass Institute and RAISE US"
+  role: author
+  theme: ai-entry-level
+  url: https://www.burningglassinstitute.org/research/fewer-rungs-new-bridges
+  pdf: https://cdn.prod.website-files.com/693f37195f5b90aff2c22f0a/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf
+  takeaway: "AI is moving work toward jobs it makes more productive and away from jobs it can do alone, which narrows the first rung of office careers while opening 98 established routes into better-paid work."
+  featured: true
+  key_finding: "In the occupations most exposed to AI, employment grew by 1.4 million between 2023 and 2025 where AI mostly helps workers, and fell by about 820,000 where AI could do much of the work itself."
+  chart: assets/charts/fewer-rungs-new-bridges.png
+  chart_alt: "Bar chart of the change in US employment between May 2023 and May 2025 among the third of occupations most exposed to AI. Occupations where AI mainly helps workers gained 1.4 million jobs; occupations where AI could do much of the work lost about 820,000."
+
+- title: "Talent at Risk"
+  subtitle: "The Crisis Facing Global Health Research and What Can Be Done"
+  authors: [Harry Carr, Mariano Mamertino]
+  date: 2026-07-01
+  date_precision: month
+  type: report
+  venue: "Burning Glass Institute"
+  role: author
+  theme: other
+  url: https://www.burningglassinstitute.org/research/talent-at-risk
+  pdf: https://cdn.prod.website-files.com/693f37195f5b90aff2c22f0a/6a67c66c2ddd41ccb8886b26_Talent%20at%20Risk%20-%20July%202026.pdf
+  takeaway: "The small scientific workforce behind global health research is fragile: 85% of people who enter key discovery roles leave within five years, so the challenge is keeping talent more than attracting it."
+
+- title: "Mind the Technician Gap"
+  subtitle: "Why the UK Lacks the Skilled Workforce to Deliver Its Industrial Strategy"
+  authors: [Harry Carr, Mariano Mamertino]
+  date: 2025-12-01
+  date_precision: month
+  type: report
+  venue: "Burning Glass Institute"
+  role: author
+  theme: skills-mobility
+  url: https://www.burningglassinstitute.org/research/mind-the-technician-gap-why-the-uk-lacks-the-skilled-workforce-to-deliver-its-industrial-strategy
+  pdf: https://cdn.prod.website-files.com/693f37195f5b90aff2c22f0a/69f36e45b245b9e053ebd7b6_%5BPOLICYMAKERS%5D%2BMind%2Bthe%2BTechnician%2BGap%2BDecember%2B2025.pdf
+  more_links:
+    - label: "Statistical paper (PDF)"
+      url: https://cdn.prod.website-files.com/693f37195f5b90aff2c22f0a/69f36e4df486aebbeb336f0d_%5BSTATISTICAL%5DThe%2BTechnician%2BOpportunity%2BDecember%2B2025.pdf
+  takeaway: "Britain does not have enough technicians to deliver its industrial strategy: more than one in three of the technician roles central to it already face severe shortages."
+
+- title: "No Country for Young Grads"
+  subtitle: "The Structural Forces That Are Reshaping Entry-Level Employment"
+  authors: [Gad Levanon, Matt Sigelman, Mariano Mamertino, Mels de Zeeuw, Gwynn Guilford]
+  date: 2025-07-01
+  date_precision: month
+  type: report
+  venue: "Burning Glass Institute"
+  role: author
+  theme: ai-entry-level
+  url: https://www.burningglassinstitute.org/research/no-country-for-young-grads
+  pdf: https://cdn.prod.website-files.com/693f37195f5b90aff2c22f0a/6abfb4ea5d4ea5ddc99c387f_No%20Country%20for%20Young%20Grads%20-%20July%202025.pdf
+  takeaway: "Young college graduates face rising unemployment and widespread underemployment because of structural shifts, not the business cycle: AI, leaner post-pandemic hiring and a growing supply of graduates."
+  featured: true
+  key_finding: "Unemployment among college graduates aged 22 to 27 rose from 3.7% in 2018–19 to 4.7% in the latest two years, a far bigger increase than for any older group of graduates."
+  chart: assets/charts/no-country-for-young-grads.png
+  chart_alt: "Dot plot of unemployment rates for US college graduates by age group, 2018–19 against the past 24 months. Ages 22 to 27 rose from 3.7% to 4.7%; ages 28 to 34 from 2.0% to 2.5%; ages 35 to 44 from 1.7% to 1.9%; ages 45 and over edged down from 2.3% to 2.2%."
+
+- title: "The Jobs That Mobilize Framework"
+  subtitle: "A Data-Driven Playbook for America’s Workforce"
+  authors: [Katherine Townsend Kiernan, Mariano Mamertino, Frank Steemers, Stuart Andreason]
+  date: 2025-03-01
+  date_precision: month
+  type: report
+  venue: "Burning Glass Institute"
+  role: author
+  theme: skills-mobility
+  url: https://www.burningglassinstitute.org/research/the-jobs-that-mobilize-framework
+  pdf: https://cdn.prod.website-files.com/693f37195f5b90aff2c22f0a/6977bf37edce13ecbe7b9426_Jobs%2BThat%2BMobilize%2BNational%2BFramework%2B-%2BUpdate.pdf
+  takeaway: "A data-driven framework, piloted in Houston, for identifying jobs that pay well and offer upward mobility without a four-year degree, and for mapping the routes workers can take into them."
+
+- title: "The British Opportunity Index"
+  subtitle: "How Great Britain's largest companies drive economic mobility and positive career outcome for their employees"
+  authors: [Matt Sigelman, Joseph Fuller, Mariano Mamertino, Shrinidhi Rao]
+  date: 2024-11-01
+  date_precision: month
+  type: report
+  venue: "Burning Glass Institute"
+  role: author
+  theme: skills-mobility
+  url: https://www.burningglassinstitute.org/research/the-british-opportunity-index
+  pdf: https://cdn.prod.website-files.com/693f37195f5b90aff2c22f0a/697a3b95a0ff0779eadf7719_The%2BBritish%2BOpportunity%2BIndex%2BvF%20(1).pdf
+  more_links:
+    - label: "Explore the index"
+      url: https://britishopportunityindex.org/
+  takeaway: "A first index of how Britain's largest employers shape their workers' mobility, pay and careers; comparing similar roles across firms, it finds that company practices, not industry, make the decisive difference."
+
+- title: "Competing for Jobs: How COVID-19 Changes Search Behaviour in the Labour Market"
+  authors: [Anja Bauer, Kristin Keveloh, Mariano Mamertino, Enzo Weber]
+  date: 2023-12-06
+  date_precision: year
+  type: journal-article
+  venue: "German Economic Review, 24(4), 323–347"
+  role: author
+  theme: migration-job-search
+  url: https://doi.org/10.1515/ger-2021-0010
+  url_label: "Journal page (open access)"
+  pdf: https://www.degruyterbrill.com/document/doi/10.1515/ger-2021-0010/pdf
+  more_links:
+    - label: "2020 working paper version (IAB Discussion Paper 33/2020)"
+      url: https://ideas.repec.org/p/iab/iabdpa/202033.html
+  takeaway: "LinkedIn data for Germany show that competition for jobs rose sharply at the start of the pandemic because more people were searching, not because they searched harder, while applications shifted across industries and towards less senior roles."
+
+- title: "Migration and online job search: A gravity model approach"
+  authors: [Mariano Mamertino, Tara M. Sinclair]
+  date: 2019-08-01
+  date_precision: year
+  type: journal-article
+  venue: "Economics Letters, 181, 51–53"
+  role: author
+  theme: migration-job-search
+  url: https://doi.org/10.1016/j.econlet.2019.05.005
+  url_label: "Journal page"
+  more_links:
+    - label: "IDEAS/RePEc record"
+      url: https://ideas.repec.org/a/eee/ecolet/v181y2019icp51-53.html
+  takeaway: "Cross-border job searches on a large job site track official migration flows closely and respond to the same gravity-model drivers, which makes online search a promising early indicator of migration intentions."
+
+- title: "Online Job Search and Migration Intentions Across EU Member States"
+  authors: [Tara M. Sinclair, Mariano Mamertino]
+  date: 2016-04-01
+  date_precision: year
+  type: working-paper
+  venue: "IIEP Working Paper 2016-5, Institute for International Economic Policy, The George Washington University"
+  role: author
+  theme: migration-job-search
+  url: https://ideas.repec.org/p/gwi/wpaper/2016-5.html
+  url_label: "IDEAS/RePEc record"
+  pdf: https://www.gwu.edu/~iiep/assets/docs/papers/2016WP/SinclairIIEPWP2016-5.pdf
+  takeaway: "Job-search traffic on Indeed across the EU-15 shows that cross-border interest is concentrated in a few large economies and is shaped by language, visa rules and the health of each labour market."
+
+- title: "Europe on the Move"
+  subtitle: "Cross-Border Job Search in the EU & What It Means for Employers"
+  authors: [Mariano Mamertino]
+  date: 2016-01-01
+  date_precision: year
+  type: report
+  venue: "Indeed Hiring Lab"
+  role: author
+  theme: migration-job-search
+  pdf: http://offers.indeed.com/rs/699-SXJ-715/images/Indeed%20Hiring%20Lab%20-%20EU%20Migration.pdf
+  takeaway: "Using Indeed search data and Eurostat migration statistics, the report maps which EU countries attract or lose jobseeker interest and what those cross-border patterns mean for employers recruiting internationally."
+
+- title: "World of Work Report 2014"
+  subtitle: "Developing with jobs"
+  authors: [International Labour Office]
+  date: 2014-05-27
+  date_precision: year
+  type: report
+  venue: "Geneva: ILO"
+  role: author
+  role_note: "Co-author of Chapters 2, 3 and 4."
+  theme: other
+  url: https://www.ilo.org/publications/world-work-2014-developing-jobs
+  pdf: https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@dgreports/@dcomm/documents/publication/wcms_243961.pdf
+  takeaway: "Covering more than 140 developing countries, the report finds that those which invested in quality jobs, cutting working poverty and vulnerable employment, went on to achieve faster growth in income per person."
+
+- title: "Independent evaluation of the ILO's strategy to promote sustainable enterprises and decent work"
+  authors: [International Labour Office, Evaluation Unit]
+  date: 2013-09-01
+  date_precision: year
+  type: report
+  venue: "Geneva: ILO"
+  role: contributor
+  role_note: "Credited in the acknowledgements for research assistance and a desk review."
+  theme: other
+  url: https://www.ilo.org/publications/independent-evaluation-ilos-strategy-promote-sustainable-enterprises-and-0
+  pdf: https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@ed_mas/@eval/documents/publication/wcms_224409.pdf
+  takeaway: "An assessment of how the ILO put its sustainable enterprise strategy into practice between 2007 and 2012."
+
+- title: "The Future of Jobs Report 2020"
+  authors: [World Economic Forum]
+  date: 2020-10-20
+  date_precision: year
+  type: report
+  venue: "Geneva: World Economic Forum"
+  role: contributor
+  role_note: "Listed among the report's contributors (p. 157), as Senior Economist in LinkedIn's Economic Graph team."
+  theme: skills-mobility
+  url: https://www.weforum.org/publications/the-future-of-jobs-report-2020
+  pdf: https://www3.weforum.org/docs/WEF_Future_of_Jobs_2020.pdf
+  takeaway: "Combining an employer survey with partner data, the report estimates that by 2025 automation may displace 85 million jobs while 97 million new roles emerge."
+
+- title: "Benchmarking Higher Education System Performance"
+  authors: [OECD]
+  date: 2019-06-11
+  date_precision: year
+  type: report
+  venue: "Paris: OECD Publishing"
+  role: contributor
+  role_note: "The report credits LinkedIn for a statistical collaboration (Box 5.10)."
+  theme: other
+  url: https://doi.org/10.1787/be5514d7-en
+  pdf: https://www.oecd.org/content/dam/oecd/en/publications/reports/2019/06/benchmarking-higher-education-system-performance_bf779568/be5514d7-en.pdf
+  takeaway: "A broad, data-rich comparison of higher education systems across OECD countries, at a time of pressure to widen access, contain costs and keep provision relevant."
+
+- title: "Trade beyond Doha"
+  subtitle: "Prospects for Asia-Pacific Least Developed Countries"
+  authors: ["Mia Mikic and Pedro J. Martinez Edo (eds.)"]
+  date: 2011-12-01
+  date_precision: year
+  type: report
+  venue: "Studies in Trade and Investment No. 76. Bangkok: United Nations ESCAP"
+  role: contributor
+  role_note: "Acknowledged for creating the book's charts."
+  theme: other
+  url: https://www.unescap.org/publications/trade-beyond-doha-prospects-asia-pacific-least-developed-countries-studies-trade-and
+  pdf: https://repository.unescap.org/bitstreams/9152e83d-10d3-4c54-acd5-623b3304b1de/download
+  takeaway: "The volume examines how Asia-Pacific least developed countries can improve their development prospects through trade, from market access to Aid for Trade."

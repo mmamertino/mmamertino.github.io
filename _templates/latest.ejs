@@ -1,0 +1,25 @@
+```{=html}
+<%
+const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+const parts = (d) => { const s = d instanceof Date ? d.toISOString() : String(d ?? ""); const m = s.match(/(\d{4})-(\d{2})-(\d{2})/); return m ? { y: +m[1], m: +m[2], d: +m[3] } : null; };
+const showDate = (item) => { const p = parts(item.date); if (!p) return ""; if (item.date_precision === "year") return `${p.y}`; if (item.date_precision === "month") return `${MONTHS[p.m - 1]} ${p.y}`; return `${p.d} ${MONTHS[p.m - 1]} ${p.y}`; };
+const isoDate = (item) => { const p = parts(item.date); return p ? `${p.y}-${String(p.m).padStart(2, "0")}-${String(p.d).padStart(2, "0")}` : ""; };
+const year = (item) => (parts(item.date) || {}).y;
+const THEMES = { "ai-entry-level": "AI and entry-level work", "skills-mobility": "Skills and mobility", "migration-job-search": "Migration and job search", "other": "Other" };
+const TYPES = { "report": "Report", "journal-article": "Journal article", "working-paper": "Working paper" };
+const joinNames = (a) => a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1];
+const authorLine = (item) => joinNames((item.authors || []).map((n) => n === "Mariano Mamertino" ? `<strong>${esc(n)}</strong>` : esc(n)));
+%>
+<ul class="plain-list latest">
+<% for (const item of items) {
+     const kind = item.outlet ? "Media" : (Array.isArray(item.authors) ? "Research" : "Writing");
+     const href = item.url || item.path;
+     const source = item.outlet || item.venue || ""; %>
+  <li>
+    <div class="meta"><span class="kicker"><%= kind %></span><br><time datetime="<%= isoDate(item) %>"><%= showDate(item) %></time></div>
+    <div class="what"><a href="<%= esc(href) %>"><%= esc(item.title) %></a><% if (source) { %><div class="meta"><%= esc(source) %></div><% } %></div>
+  </li>
+<% } %>
+</ul>
+```

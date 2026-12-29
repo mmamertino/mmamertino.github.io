@@ -1,0 +1,30 @@
+---
+title: "Writing"
+description: "Posts on labor markets, plus an archive of monthly commentary from 2020 to 2022."
+aliases:
+  - /home/blog
+listing:
+  id: posts
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  date-format: iso
+  page-size: 100
+  template: ../_templates/posts.ejs
+  feed:
+    title: "Mariano Mamertino: Writing"
+    description: "Posts on labor markets by Mariano Mamertino."
+    items: 20
+---
+
+::: {#posts}
+:::
+
+## Archive
+
+[Monthly labour market commentary, 2020–22](archive/index.qmd): 22 short notes on data releases for the UK, the US, the EU and Italy.
+
+## Elsewhere
+
+- [Posts on LinkedIn](https://www.linkedin.com/in/mamertino/recent-activity/shares/)
+- [Posts on the Indeed Hiring Lab blog](https://www.hiringlab.org/uk/blog/author/mariano/)
+- [RSS feed for this page](index.xml)

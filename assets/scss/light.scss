@@ -1,0 +1,9 @@
+/*-- scss:defaults --*/
+// Light palette. Contrast against $body-bg: text 16.7, muted 6.2, accent 6.4 (WCAG AA needs 4.5).
+$body-bg: #ffffff;
+$body-color: #1c1e21;
+$mm-surface: #f6f4ef;
+$mm-muted: #5b616a;
+$mm-rule: #dedad2;
+$mm-accent: #a63d17;
+$link-color: $mm-accent;
