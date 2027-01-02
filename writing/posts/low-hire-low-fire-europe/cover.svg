@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<rect x="135" y="65" width="130" height="170" rx="10" fill="#46618a"/>
+<circle cx="167" cy="98" r="9" fill="#a8b8cd"/><circle cx="167" cy="134" r="9" fill="#a8b8cd"/><circle cx="167" cy="170" r="9" fill="#a8b8cd"/><circle cx="167" cy="206" r="9" fill="#a8b8cd"/><circle cx="200" cy="98" r="9" fill="#a8b8cd"/><circle cx="200" cy="134" r="9" fill="#a8b8cd"/><circle cx="200" cy="170" r="9" fill="#a8b8cd"/><circle cx="200" cy="206" r="9" fill="#a8b8cd"/><circle cx="233" cy="98" r="9" fill="#a8b8cd"/><circle cx="233" cy="134" r="9" fill="#a8b8cd"/><circle cx="233" cy="170" r="9" fill="#a8b8cd"/><circle cx="233" cy="206" r="9" fill="#a8b8cd"/>
+<line x1="38" y1="150" x2="104" y2="150" stroke="#a63d17" stroke-width="6" stroke-linecap="round"/><polygon points="124,150 102,137 102,163" fill="#a63d17"/>
+<line x1="278" y1="150" x2="344" y2="150" stroke="#d9916f" stroke-width="6" stroke-linecap="round"/><polygon points="364,150 342,137 342,163" fill="#d9916f"/>
+</svg>

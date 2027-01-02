@@ -47,9 +47,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-cebfacd7aaa5aee3561c2d31bbcc31f1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-8279ed642836c165957e39b43e37987a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-cebfacd7aaa5aee3561c2d31bbcc31f1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-390de203863d629dc5c621587a083d4e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-5b0db6ed57960ecc6667ec867a17f792.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-390de203863d629dc5c621587a083d4e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -68,6 +68,28 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-writing .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-project','listing-website','listing-format','listing-execute','listing-engines','listing-language','listing-author','listing-date-format','listing-title-block-style','listing-body-classes','listing-template-partials','listing-filters','listing-title','listing-date','listing-description','listing-image','listing-cover','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-hero','listing-hero_alt','listing-lang',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-website","listing-format","listing-execute","listing-engines","listing-language","listing-author","listing-date-format","listing-title-block-style","listing-body-classes","listing-template-partials","listing-filters","listing-title","listing-date","listing-description","listing-image","listing-cover","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-hero","listing-hero_alt","listing-lang"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-writing'] = new List('listing-writing', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
     const listingTargetEl = window.document.querySelector('#listing-featured .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
@@ -82,29 +104,6 @@ ul.task-list li input[type="checkbox"] {
 
     window['quarto-listings'] = window['quarto-listings'] || {};
     window['quarto-listings']['listing-featured'] = new List('listing-featured', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-latest .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-title','listing-subtitle','listing-authors','listing-date','listing-date_precision','listing-type','listing-venue','listing-role','listing-theme','listing-url','listing-pdf','listing-takeaway','listing-featured','listing-key_finding','listing-chart','listing-chart_alt','listing-more_links','listing-url_label','listing-role_note','listing-outlet','listing-archive_url','listing-language','listing-summary','listing-original_url','listing-lang','listing-project','listing-website','listing-format','listing-execute','listing-engines','listing-author','listing-date-format','listing-title-block-style','listing-filters','listing-description','listing-image','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
-      page: 25,
-    pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
-      searchColumns: ["listing-title","listing-subtitle","listing-authors","listing-date","listing-date_precision","listing-type","listing-venue","listing-role","listing-theme","listing-url","listing-pdf","listing-takeaway","listing-featured","listing-key_finding","listing-chart","listing-chart_alt","listing-more_links","listing-url_label","listing-role_note","listing-outlet","listing-archive_url","listing-language","listing-summary","listing-original_url","listing-lang","listing-project","listing-website","listing-format","listing-execute","listing-engines","listing-author","listing-date-format","listing-title-block-style","listing-filters","listing-description","listing-image","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-latest'] = new List('listing-latest', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -406,57 +405,78 @@ ul.task-list li input[type="checkbox"] {
 <p><img src="assets/img/mariano-mamertino-headshot.jpg" alt="Portrait of Mariano Mamertino, smiling, in a dark blue shirt, outdoors." width="720" height="865"></p>
 </div>
 </div>
-<section id="featured-research" class="level2">
-<h2 data-anchor-id="featured-research">Featured research</h2>
+<section id="writing" class="level2">
+<h2 data-anchor-id="writing">Writing</h2>
+<div id="listing-writing" class="quarto-listing quarto-listing-container-custom">
+
+<article class="lead-post">
+  <div class="text">
+    <div class="kicker">Latest post · <time datetime="2026-12-21">21 December 2026</time></div>
+    <h3><a href="./writing/posts/europe-labor-market-2026-review/index.html">Europe's Labor Market: 2026 in Review and the Road Ahead</a></h3>
+    <p class="summary">Euro area unemployment rose in 2026 for the first time since the pandemic, as employers hired less, young workers lost ground and job growth leaned on the public sector and on workers born abroad.</p>
+    <p class="read" aria-hidden="true">Read the post →</p>
+  </div>
+  <figure class="chart-frame figure"><img src="./writing/posts/europe-labor-market-2026-review/figure-1.png" alt="Line chart of hiring rates (share of workers who started their job in the past three months), 2019 to Q3 2026. Spain fell from 6.3% to 5.9% and France from 4.9% to 4.4%; Germany rose from 3.9% to 4.2%. Italy's line drops to 1.8%, flagged as under-recorded since 2024." class="figure-img"></figure>
+</article>
+
+<ul class="post-cards">
+
+  <li>
+    <figure class="chart-frame figure"><img src="./writing/posts/imprese-italiane-valore-salari/figure-1.png" alt="Grafico a punti: quota del valore aggiunto che resta alle imprese dopo il costo del lavoro, Italia e Germania, 2024. L'Italia supera la Germania in manifattura (38% contro 28%) e in informazione e comunicazione (38% contro 24%), non in trasporti e servizi amministrativi." loading="lazy" class="figure-img"></figure>
+    <div class="kicker"><time datetime="2026-12-14">14 December 2026</time></div>
+    <h3 lang="it"><a href="./writing/posts/imprese-italiane-valore-salari/index.html">Le imprese italiane trattengono più valore e pagano meno</a></h3>
+    <p>In Italian. Compared with Germany, Italian firms in manufacturing and in information and communication pass a smaller share of the value they create on to workers, which suggests there is room for higher pay.</p>
+  </li>
+
+  <li>
+    <figure class="chart-frame figure"><img src="./writing/posts/young-and-older-workers-europe/figure-1.png" alt="Small-multiple line charts for the euro area, Germany, France, Italy and Spain: employment of ages 15-24 and 25-74, 2015 to mid-2026, with 2019 = 100. Youth employment swings more: it plunges in 2020, then reaches about 140 in Spain and 118 in France, but dips below 100 in Italy." loading="lazy" class="figure-img"></figure>
+    <div class="kicker"><time datetime="2026-11-17">17 November 2026</time></div>
+    <h3><a href="./writing/posts/young-and-older-workers-europe/index.html">A Growing Divide Between Young and Older Workers in Europe</a></h3>
+    <p>Young Europeans gained the most from the post-pandemic jobs boom, but over the past year their employment has stalled while older workers' kept rising.</p>
+  </li>
+
+  <li>
+    <figure class="chart-frame figure"><img src="./writing/posts/low-hire-low-fire-europe/figure-1.png" alt="Line chart of hiring rates (share of workers who started their job in the past three months), 2015 to 2026, for the euro area, Germany, France, Italy and Spain. All plunge in the 2020 lockdowns, rebound, then drift down; Spain is highest near 6% and Italy falls below 2%." loading="lazy" class="figure-img"></figure>
+    <div class="kicker"><time datetime="2026-10-26">26 October 2026</time></div>
+    <h3><a href="./writing/posts/low-hire-low-fire-europe/index.html">Europe's Low-Hire, Low-Fire Labor Market</a></h3>
+    <p>Euro area employers are hiring less while job losses stay low and employment still grows: the marks of a low-hire, low-fire labor market.</p>
+  </li>
+
+</ul>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+<p><a href="./writing/index.html" class="more-link">All writing</a></p>
+</section>
+<section id="featured-research" class="level2 band">
+<h2 class="band" data-anchor-id="featured-research">Featured research</h2>
 <div id="listing-featured" class="quarto-listing quarto-listing-container-custom">
 
 <ul class="featured">
 
   <li>
-    <div class="kicker">AI and entry-level work · November 2026</div>
-    <h3><a href="https://www.burningglassinstitute.org/research/fewer-rungs-new-bridges">Fewer Rungs, New Bridges</a></h3>
-    <p class="finding">In the occupations most exposed to AI, employment grew by 1.4 million between 2023 and 2025 where AI mostly helps workers, and fell by about 820,000 where AI could do much of the work itself.</p>
+    <div class="text">
+      <div class="kicker">AI and entry-level work · November 2026</div>
+      <h3><a href="https://www.burningglassinstitute.org/research/fewer-rungs-new-bridges">Fewer Rungs, New Bridges</a></h3>
+      <p class="finding">In the occupations most exposed to AI, employment grew by 1.4 million between 2023 and 2025 where AI mostly helps workers, and fell by about 820,000 where AI could do much of the work itself.</p>
+      <p class="more-link"><a href="https://www.burningglassinstitute.org/research/fewer-rungs-new-bridges">Read the report<span class="visually-hidden">: Fewer Rungs, New Bridges</span></a> · <a href="https://cdn.prod.website-files.com/693f37195f5b90aff2c22f0a/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf">PDF<span class="visually-hidden">: Fewer Rungs, New Bridges</span></a></p>
+    </div>
     <figure class="figure"><img src="assets/charts/fewer-rungs-new-bridges.png" alt="Bar chart of the change in US employment between May 2023 and May 2025 among the third of occupations most exposed to AI. Occupations where AI mainly helps workers gained 1.4 million jobs; occupations where AI could do much of the work lost about 820,000." loading="lazy" width="720" height="450" class="figure-img"></figure>
-    <p class="more-link" style="margin-top:auto"><a href="https://www.burningglassinstitute.org/research/fewer-rungs-new-bridges">Read the report<span class="visually-hidden">: Fewer Rungs, New Bridges</span></a> · <a href="https://cdn.prod.website-files.com/693f37195f5b90aff2c22f0a/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf">PDF<span class="visually-hidden">: Fewer Rungs, New Bridges</span></a></p>
   </li>
 
   <li>
-    <div class="kicker">AI and entry-level work · July 2025</div>
-    <h3><a href="https://www.burningglassinstitute.org/research/no-country-for-young-grads">No Country for Young Grads</a></h3>
-    <p class="finding">Unemployment among college graduates aged 22 to 27 rose from 3.7% in 2018–19 to 4.7% in the latest two years, a far bigger increase than for any older group of graduates.</p>
+    <div class="text">
+      <div class="kicker">AI and entry-level work · July 2025</div>
+      <h3><a href="https://www.burningglassinstitute.org/research/no-country-for-young-grads">No Country for Young Grads</a></h3>
+      <p class="finding">Unemployment among college graduates aged 22 to 27 rose from 3.7% in 2018–19 to 4.7% in the latest two years, a far bigger increase than for any older group of graduates.</p>
+      <p class="more-link"><a href="https://www.burningglassinstitute.org/research/no-country-for-young-grads">Read the report<span class="visually-hidden">: No Country for Young Grads</span></a> · <a href="https://cdn.prod.website-files.com/693f37195f5b90aff2c22f0a/6abfb4ea5d4ea5ddc99c387f_No%20Country%20for%20Young%20Grads%20-%20July%202025.pdf">PDF<span class="visually-hidden">: No Country for Young Grads</span></a></p>
+    </div>
     <figure class="figure"><img src="assets/charts/no-country-for-young-grads.png" alt="Dot plot of unemployment rates for US college graduates by age group, 2018–19 against the past 24 months. Ages 22 to 27 rose from 3.7% to 4.7%; ages 28 to 34 from 2.0% to 2.5%; ages 35 to 44 from 1.7% to 1.9%; ages 45 and over edged down from 2.3% to 2.2%." loading="lazy" width="720" height="450" class="figure-img"></figure>
-    <p class="more-link" style="margin-top:auto"><a href="https://www.burningglassinstitute.org/research/no-country-for-young-grads">Read the report<span class="visually-hidden">: No Country for Young Grads</span></a> · <a href="https://cdn.prod.website-files.com/693f37195f5b90aff2c22f0a/6abfb4ea5d4ea5ddc99c387f_No%20Country%20for%20Young%20Grads%20-%20July%202025.pdf">PDF<span class="visually-hidden">: No Country for Young Grads</span></a></p>
   </li>
 
 </ul>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 <p><a href="./research/index.html" class="more-link">All research</a></p>
-</section>
-<section id="latest" class="level2">
-<h2 data-anchor-id="latest">Latest</h2>
-<div id="listing-latest" class="quarto-listing quarto-listing-container-custom">
-
-<ul class="plain-list latest">
-
-  <li>
-    <div class="meta"><span class="kicker">Writing</span><br><time datetime="2026-12-21">21 December 2026</time></div>
-    <div class="what"><a href="./writing/posts/europe-labor-market-2026-review/index.html">Europe's Labor Market: 2026 in Review and the Road Ahead</a></div>
-  </li>
-
-  <li>
-    <div class="meta"><span class="kicker">Writing</span><br><time datetime="2026-12-14">14 December 2026</time></div>
-    <div class="what"><a href="./writing/posts/imprese-italiane-valore-salari/index.html">Le imprese italiane trattengono più valore e pagano meno</a></div>
-  </li>
-
-  <li>
-    <div class="meta"><span class="kicker">Writing</span><br><time datetime="2026-11-17">17 November 2026</time></div>
-    <div class="what"><a href="./writing/posts/young-and-older-workers-europe/index.html">A Growing Divide Between Young and Older Workers in Europe</a></div>
-  </li>
-
-</ul>
-<div class="listing-no-matching d-none">No matching items</div>
-</div>
 
 
 
