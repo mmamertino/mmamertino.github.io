@@ -3,6 +3,7 @@ title: "Segmented Progress: A tight labor market, but few quality jobs in Brazil
 date: 2025-04-28
 description: "Brazil's labor market is tight and growth looks strong, yet most new jobs are low-paid, and housing and agribusiness show the same split."
 image: /assets/img/cards/brazil-tight-labor-market-few-quality-jobs.png
+cover: cover.svg
 ---
 
 On the surface, Brazil’s economy looks strong. Real GDP grew by 3.4% in 2024, supported by robust household consumption driven by rising incomes and strong employment. On the labor market front, solid job creation and wage growth are expected to continue fueling household consumption this year. Demand for key exports such as soybeans remains strong, and the trade war between China and the US presents opportunities for gaining export shares. Yet behind this flattering macro picture lies a more fragmented economic reality. Job creation has been strong, but the quality and distribution of these new roles raise concerns — with employment increasingly concentrated in lower-wage sectors and signs of deepening polarization. In a country where GDP per capita remains stuck at middling levels, these shifts point to a broader disconnect: growth that appears healthy on the surface but is unevenly felt across the workforce and across cities. Let’s take a closer look.

@@ -2,5 +2,9 @@
 author: "Mariano Mamertino"
 date-format: "D MMMM YYYY"
 title-block-style: default
+body-classes: post
+# The title band of a post (label, title, description, author, date, illustration)
+template-partials:
+  - ../../_templates/title-block.html
 filters:
   - ../../_filters/article-jsonld.lua

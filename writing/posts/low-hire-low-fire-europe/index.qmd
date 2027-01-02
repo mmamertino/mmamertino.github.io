@@ -3,6 +3,9 @@ title: "Europe's Low-Hire, Low-Fire Labor Market"
 date: 2026-10-26
 description: "Euro area employers are hiring less while job losses stay low and employment still grows: the marks of a low-hire, low-fire labor market."
 image: /assets/img/cards/low-hire-low-fire-europe.png
+cover: cover.svg
+hero: figure-1.png
+hero_alt: "Line chart of hiring rates (share of workers who started their job in the past three months), 2015 to 2026, for the euro area, Germany, France, Italy and Spain. All plunge in the 2020 lockdowns, rebound, then drift down; Spain is highest near 6% and Italy falls below 2%."
 ---
 
 ### Employers across the euro area are hiring less, but job losses remain low by historical standards and employment is still growing. Spain is the exception, while Germany and France show early signs of strain.

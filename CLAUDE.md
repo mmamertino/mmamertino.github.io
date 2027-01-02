@@ -7,7 +7,7 @@ Personal website of Mariano Mamertino, economist. Built with Quarto, published w
 | Path | What it is |
 |---|---|
 | `_quarto.yml` | Site settings, navigation, theme |
-| `index.qmd` | Home: intro, featured reports, latest three items |
+| `index.qmd` | Home: intro, the four newest posts with their charts, featured reports |
 | `research/index.qmd` | Research list, built from `data/publications.yml` |
 | `writing/index.qmd` | Post list and RSS feed |
 | `writing/posts/<slug>/index.qmd` | One folder per post |
@@ -16,7 +16,8 @@ Personal website of Mariano Mamertino, economist. Built with Quarto, published w
 | `about.qmd` | Career story, education, CV download |
 | `data/` | All list content: `publications.yml`, `media.yml`, `events.yml`, `inbox.md`, `ignore.yml` |
 | `_templates/*.ejs` | How each list is drawn. Content never goes here |
-| `assets/scss/` | Design: `site.scss` (layout and type), `light.scss` and `dark.scss` (colours) |
+| `_templates/title-block.html` | The title band at the top of every post |
+| `assets/scss/` | Design: `site.scss` (layout and type), `light.scss` and `dark.scss` (colours). Light theme: terracotta for links and writing, slate blue for labels, headings and research, warm ivory bands to set sections apart |
 | `assets/img/`, `assets/charts/`, `assets/cv/` | Images, charts, CV |
 | `scripts/` | R scripts for charts, preview cards and image resizing |
 
@@ -95,6 +96,8 @@ A post is a folder `writing/posts/<slug>/index.qmd` with `title`, `date`, `descr
 
 - Charts for a post sit in the post's own folder as `figure-1.png`, `figure-2.png` ... Each needs a description for screen readers: `![caption](figure-1.png){fig-alt="What the chart shows."}`.
 - Only Mariano's own charts are stored. Where an article used someone else's chart, the post says so and links to the original.
+- The first of Mariano's own charts is named in the front matter as `hero: figure-1.png`, with `hero_alt` repeating that chart's description. The home page shows it beside the post. A post with no chart of its own leaves both out.
+- `cover: cover.svg` names the small illustration shown in the post's title band and in the post list. It is a simple drawing in the site's colours (terracotta `#a63d17`, slate blue `#46618a`, sand `#d8c6a3`), 400 by 300, with no background, no words and no numbers, kept in the post's folder. It decorates; it never stands in for a chart.
 - A post in Italian adds `lang: it` and starts its `description` with "In Italian."
 - A post first published on LinkedIn ends with a note linking the original.
 - `writing/Articles/` is Mariano's private LinkedIn export. It is ignored by git and must never be committed or published.

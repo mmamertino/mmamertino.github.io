@@ -3,6 +3,9 @@ title: "A Growing Divide Between Young and Older Workers in Europe"
 date: 2026-11-17
 description: "Young Europeans gained the most from the post-pandemic jobs boom, but over the past year their employment has stalled while older workers' kept rising."
 image: /assets/img/cards/young-and-older-workers-europe.png
+cover: cover.svg
+hero: figure-1.png
+hero_alt: "Small-multiple line charts for the euro area, Germany, France, Italy and Spain: employment of ages 15-24 and 25-74, 2015 to mid-2026, with 2019 = 100. Youth employment swings more: it plunges in 2020, then reaches about 140 in Spain and 118 in France, but dips below 100 in Italy."
 ---
 
 > Under-25s gained the most from the post-pandemic jobs boom. Over the past year their employment has stalled while older workers' kept rising, and youth unemployment is climbing in Germany and France.

@@ -3,6 +3,9 @@ title: "Across the Atlantic, the odds of a 'soft landing' are getting slimmer"
 date: 2023-08-17
 description: "UK vacancies keep falling and the Beveridge curve is flattening again, which makes a soft landing for the UK labor market look less likely than it did."
 image: /assets/img/cards/soft-landing-uk.png
+cover: cover.svg
+hero: /assets/img/uk-beveridge-curve-1.png
+hero_alt: "Connected scatter plot of the UK vacancy rate against the unemployment rate, 2001 to 2023. Points for 2001 to 2019 form a fairly flat, downward-sloping band. From 2020 the path turns much steeper: the vacancy rate climbs to about 4% in 2022 while unemployment stays near 4%, then falls back through June 2023."
 ---
 
 In the latest UK labor market data we saw that both unemployment and layoffs have slightly increased, while vacancies have been steadily falling over the last 13 months. At the same time, the labor force has started to grow again recently after a dismal post-pandemic performance. That would suggest that —after 14 consecutive interest hikes— the [Bank of England](https://www.linkedin.com/company/bank-of-england/) may be succeeding in rebalancing the labor market by cooling labor demand (albeit without having much of an impact on pay so far), a task which should become easier as long as labor supply keeps expanding.

@@ -14,11 +14,13 @@ const authorLine = (item) => joinNames((item.authors || []).map((n) => n === "Ma
 <ul class="featured">
 <% for (const item of items) { %>
   <li>
-    <div class="kicker"><%= esc(THEMES[item.theme] || "Research") %> · <%= showDate(item) %></div>
-    <h3><a href="<%= esc(item.url) %>"><%= esc(item.title) %></a></h3>
-    <p class="finding"><%= esc(item.key_finding) %></p>
+    <div class="text">
+      <div class="kicker"><%= esc(THEMES[item.theme] || "Research") %> · <%= showDate(item) %></div>
+      <h3><a href="<%= esc(item.url) %>"><%= esc(item.title) %></a></h3>
+      <p class="finding"><%= esc(item.key_finding) %></p>
+      <p class="more-link"><a href="<%= esc(item.url) %>">Read the report<span class="visually-hidden">: <%= esc(item.title) %></span></a><% if (item.pdf) { %> · <a href="<%= esc(item.pdf) %>">PDF<span class="visually-hidden">: <%= esc(item.title) %></span></a><% } %></p>
+    </div>
     <% if (item.chart) { %><figure><img src="<%= esc(item.chart) %>" alt="<%= esc(item.chart_alt) %>" loading="lazy" width="720" height="450"></figure><% } %>
-    <p class="more-link" style="margin-top:auto"><a href="<%= esc(item.url) %>">Read the report<span class="visually-hidden">: <%= esc(item.title) %></span></a><% if (item.pdf) { %> · <a href="<%= esc(item.pdf) %>">PDF<span class="visually-hidden">: <%= esc(item.title) %></span></a><% } %></p>
   </li>
 <% } %>
 </ul>

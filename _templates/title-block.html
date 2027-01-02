@@ -1,0 +1,13 @@
+<header id="title-block-header" class="quarto-title-block post-head">
+<div class="text">
+<p class="kicker"><a href="/writing/">Writing</a></p>
+<h1 class="title">$title$</h1>
+$if(description)$
+<p class="description">$description$</p>
+$endif$
+<p class="byline">$for(by-author)$$by-author.name.literal$$sep$, $endfor$$if(date)$ · <time class="date">$date$</time>$endif$</p>
+</div>
+$if(cover)$
+<div class="art"><img class="post-art" src="$cover$" alt="" width="400" height="300"></div>
+$endif$
+</header>

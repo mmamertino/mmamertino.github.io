@@ -21,6 +21,10 @@ $link-decoration: underline;
   --mm-muted: #{$mm-muted};
   --mm-rule: #{$mm-rule};
   --mm-accent: #{$mm-accent};
+  --mm-accent2: #{$mm-accent2};
+  --mm-heading: #{$mm-heading};
+  --mm-tile: #{$mm-tile};
+  --mm-top: 2.5rem;   // space between the header and the page content
   --mm-sans: #{$font-family-sans-serif};
   --mm-page: 68rem;   // overall page width
   --mm-measure: 42rem; // comfortable line length for running text
@@ -49,7 +53,7 @@ body { text-rendering: optimizeLegibility; }
 .navbar .nav-link.active { text-decoration: underline; text-decoration-color: var(--mm-accent); text-underline-offset: 0.45em; text-decoration-thickness: 2px; }
 .navbar-toggler { border-color: var(--mm-rule); }
 
-#quarto-content { padding-top: 2.5rem; padding-bottom: 4rem; display: block; }
+#quarto-content { padding-top: var(--mm-top); padding-bottom: 4rem; display: block; }
 main.content { max-width: var(--mm-measure); margin: 0; padding: 0; }
 body.wide main.content { max-width: none; }
 
@@ -65,6 +69,24 @@ footer.footer .nav-footer { padding-left: 1.25rem; padding-right: 1.25rem; }
 .nav-footer .nav-footer-left, .nav-footer .nav-footer-right { padding: 0; }
 .nav-footer .nav-footer-center { display: none; }
 
+// ---------- ivory bands ----------
+// A band is tinted edge to edge although its content stays inside the page frame:
+// the shadow paints the tint far out to both sides, the clip trims it above and below.
+section.band, .hero, #title-block-header {
+  background: var(--mm-surface);
+  box-shadow: 0 0 0 100vmax var(--mm-surface);
+  clip-path: inset(0 -100vmax);
+}
+// The first band on a page starts right under the header (Quarto pads some page types at the top; undo that)
+#quarto-document-content { padding-top: 0; }
+.hero, #title-block-header { margin-top: calc(-1 * var(--mm-top)); padding-top: var(--mm-top); }
+section.band { margin-top: 3.5rem; padding: 0.25rem 0 3rem; }
+section.band > h2:first-child { margin-top: 2.5rem; }
+// Home: the name is the page title, and the intro under it continues the same band
+#title-block-header:has(+ .hero) { margin-bottom: 0; padding-bottom: 0; display: flow-root; }
+#title-block-header + .hero { margin-top: 0; padding-top: 0.25rem; }
+main.content > .hero + section.level2 > h2 { margin-top: 3rem; }
+
 // Visible keyboard focus everywhere
 a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible, label:focus-visible {
   outline: 2px solid var(--mm-accent);
@@ -75,9 +97,9 @@ input[type="radio"]:focus-visible + label { outline: 2px solid var(--mm-accent);
 
 // ---------- type ----------
 h1, .h1 { font-size: 2.3rem; line-height: 1.15; letter-spacing: -0.015em; margin-top: 0; }
-h2, .h2 { font-size: 1.45rem; line-height: 1.25; margin-top: 3rem; margin-bottom: 1rem; border: 0; padding: 0; }
+h2, .h2 { font-size: 1.45rem; line-height: 1.25; margin-top: 3rem; margin-bottom: 1rem; border: 0; padding: 0; color: var(--mm-heading); }
 h3, .h3 { font-size: 1.15rem; line-height: 1.3; margin-top: 2rem; }
-#title-block-header { margin-bottom: 2rem; }
+#title-block-header { margin-bottom: 2.5rem; padding-bottom: 2rem; }
 #title-block-header .title { margin-bottom: 0.5rem; }
 #title-block-header .description, .lede { font-size: 1.15rem; color: var(--mm-muted); max-width: var(--mm-measure); }
 .quarto-title-meta { font-family: var(--mm-sans); font-size: 0.8rem; color: var(--mm-muted); }
@@ -94,9 +116,12 @@ hr { border-color: var(--mm-rule); opacity: 1; margin: 3rem 0; }
   font-size: 0.75rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--mm-muted);
+  color: var(--mm-accent2);
 }
+.kicker { font-weight: 600; }
 .meta { text-transform: none; letter-spacing: 0; font-size: 0.8rem; }
+blockquote { border-left: 3px solid var(--mm-accent2); background: var(--mm-surface); padding: 0.9rem 1.2rem; border-radius: 0 4px 4px 0; color: inherit; }
+blockquote p:last-child { margin-bottom: 0; }
 .more-link { font-family: var(--mm-sans); font-size: 0.9rem; }
 
 // Quarto wraps listings in its own grid classes; reset them so templates control layout.
@@ -110,28 +135,54 @@ hr { border-color: var(--mm-rule); opacity: 1; margin: 3rem 0; }
   grid-template-columns: minmax(0, 1fr) 15rem;
   gap: 3rem;
   align-items: start;
-  padding-bottom: 1rem;
+  padding-bottom: 3rem;
 }
 .hero h1 { font-size: 2.9rem; margin-bottom: 0.75rem; }
-.hero .tagline { font-size: 1.3rem; line-height: 1.4; margin-bottom: 1.25rem; max-width: 34rem; }
+.hero .tagline { font-size: 1.3rem; line-height: 1.4; margin-bottom: 1.25rem; max-width: 34rem; color: var(--mm-heading); }
 .hero .bio { max-width: 36rem; color: var(--mm-muted); }
 .hero img { border-radius: 4px; width: 100%; }
 .contact-links { list-style: none; padding: 0; margin: 1.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; font-family: var(--mm-sans); font-size: 0.9rem; }
 
-.featured { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem; margin: 0; padding: 0; list-style: none; }
-.featured > li { border-top: 2px solid var(--mm-accent); padding-top: 1rem; display: flex; flex-direction: column; }
-.featured h3 { font-size: 1.35rem; margin: 0.35rem 0 0.6rem; }
+// Writing comes first: the newest post with its chart, then three more as cards.
+// A card is one link (the title); the link is stretched so the whole card can be clicked.
+.lead-post, .post-cards > li { position: relative; }
+.lead-post a::after, .post-cards h3 a::after { content: ""; position: absolute; inset: 0; }
+.lead-post {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 2.5rem;
+  align-items: center;
+  border-top: 2px solid var(--mm-accent);
+  padding: 1.5rem 0 0;
+}
+.lead-post h3 { font-size: 1.9rem; line-height: 1.2; letter-spacing: -0.01em; margin: 0.5rem 0 0.8rem; }
+.lead-post h3 a, .post-cards h3 a { color: inherit; text-decoration: none; }
+.lead-post:hover h3 a, .post-cards > li:hover h3 a { text-decoration: underline; text-decoration-color: var(--mm-accent); text-decoration-thickness: 2px; }
+.lead-post .summary { font-size: 1.08rem; color: var(--mm-muted); margin-bottom: 1rem; }
+.lead-post .read { font-family: var(--mm-sans); font-size: 0.9rem; color: var(--mm-accent); margin: 0; }
+// Charts keep their own shape: a tall chart is shown whole inside the frame, never cropped.
+.chart-frame { margin: 0; background: #fff; border: 1px solid var(--mm-rule); border-radius: 4px; overflow: hidden; }
+.chart-frame img { display: block; width: 100%; object-fit: contain; }
+.chart-frame.art { background: var(--mm-tile); border-color: transparent; }
+.lead-post .chart-frame img { max-height: 25rem; }
+
+.post-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; list-style: none; margin: 2.5rem 0 1.5rem; padding: 0; }
+.post-cards > li { display: flex; flex-direction: column; }
+.post-cards .chart-frame img { aspect-ratio: 3 / 2; }
+.post-cards .kicker { margin-top: 0.9rem; }
+.post-cards h3 { font-size: 1.15rem; line-height: 1.3; margin: 0.3rem 0 0.4rem; }
+.post-cards p { font-size: 0.92rem; color: var(--mm-muted); margin: 0; }
+
+// Featured research: one row per report, text beside a smaller chart.
+.featured { display: grid; gap: 2rem; margin: 0 0 1.75rem; padding: 0; list-style: none; }
+.featured > li { display: grid; grid-template-columns: minmax(0, 1fr) 21rem; gap: 0.25rem 2.5rem; align-items: start; border-top: 2px solid var(--mm-accent2); padding-top: 1rem; }
+.featured .text { display: flex; flex-direction: column; }
+.featured h3 { font-size: 1.3rem; margin: 0.35rem 0 0.6rem; }
 .featured h3 a { color: inherit; text-decoration: none; }
 .featured h3 a:hover { text-decoration: underline; text-decoration-color: var(--mm-accent); }
-.featured .finding { font-size: 1.02rem; }
-.featured figure { margin: 0.5rem 0 1rem; }
+.featured .finding { font-size: 1rem; max-width: 36rem; }
+.featured figure { margin: 0.25rem 0 0; }
 .featured figure img { width: 100%; border: 1px solid var(--mm-rule); border-radius: 4px; background: #fff; }
-
-.latest > li { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 1rem; padding: 0.9rem 0; border-top: 1px solid var(--mm-rule); }
-.latest > li:last-child { border-bottom: 1px solid var(--mm-rule); }
-.latest .what { font-size: 1.05rem; }
-.latest .what a { color: inherit; text-decoration-color: var(--mm-rule); }
-.latest .what a:hover { text-decoration-color: var(--mm-accent); }
 
 // ---------- research ----------
 .theme-filter { border: 0; padding: 0; margin: 0 0 2rem; font-family: var(--mm-sans); font-size: 0.85rem; display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
@@ -176,8 +227,23 @@ details.collapsed-list h3 { font-family: var(--mm-sans); font-size: 0.8rem; lett
 .bio-box p:last-child { margin-bottom: 0; }
 
 // ---------- writing ----------
-.post-list > li { padding: 1.4rem 0; border-top: 1px solid var(--mm-rule); }
+// Post pages: the title sits in an ivory band with a small illustration beside it.
+// The band spans the page; the text below keeps its comfortable line length.
+body.post main.content { max-width: none; }
+body.post main.content > * { max-width: var(--mm-measure); }
+body.post main.content > #title-block-header { max-width: none; }
+.post-head { display: grid; grid-template-columns: minmax(0, var(--mm-measure)) minmax(0, 17rem); gap: 3rem; justify-content: space-between; align-items: center; }
+.post-head .kicker a { color: inherit; text-decoration: none; }
+.post-head .kicker a:hover { text-decoration: underline; }
+.post-head .title { margin: 0.5rem 0 0.75rem; }
+.post-head .description { margin-bottom: 1rem; }
+.post-head .byline { font-family: var(--mm-sans); font-size: 0.85rem; color: var(--mm-muted); margin: 0; }
+.post-art { display: block; width: 100%; background: var(--mm-tile); border-radius: 6px; }
+
+.post-list > li { padding: 1.4rem 0; border-top: 1px solid var(--mm-rule); display: grid; grid-template-columns: minmax(0, 1fr) 8.5rem; gap: 1.5rem; align-items: center; }
+.post-list .meta { color: var(--mm-accent2); }
 .post-list h2 { font-size: 1.35rem; margin: 0.25rem 0 0.4rem; }
+.post-list h2 { color: inherit; }
 .post-list h2 a { color: inherit; text-decoration: none; }
 .post-list h2 a:hover { text-decoration: underline; text-decoration-color: var(--mm-accent); }
 .post-list p { margin: 0; color: var(--mm-muted); }
@@ -202,12 +268,25 @@ details.collapsed-list h3 { font-family: var(--mm-sans); font-size: 0.8rem; lett
   .hero { grid-template-columns: 1fr; gap: 1.5rem; }
   .hero h1 { font-size: 2.2rem; }
   .hero .portrait { order: -1; max-width: 9rem; }
-  .featured { grid-template-columns: 1fr; }
+  :root { --mm-top: 1.5rem; }
+  .featured > li { grid-template-columns: 1fr; }
+  .lead-post { grid-template-columns: 1fr; gap: 1.25rem; }
+  .lead-post h3 { font-size: 1.5rem; }
+  .lead-post .chart-frame { order: -1; }
+  .post-cards { grid-template-columns: 1fr; }
+  .post-head { grid-template-columns: 1fr; gap: 1.25rem; }
+  .post-head .art { max-width: 11rem; order: -1; }
+  .post-list > li { grid-template-columns: 1fr; }
+  .post-list .post-art { display: none; }
   .events { grid-template-columns: 1fr; }
   .latest > li { grid-template-columns: 1fr; gap: 0.15rem; }
   .about-head { grid-template-columns: 1fr; }
   .about-head img { max-width: 9rem; }
-  #quarto-content { padding-top: 1.5rem; }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .featured > li { grid-template-columns: minmax(0, 1fr) 16rem; }
+  .post-head { grid-template-columns: minmax(0, 1fr) 13rem; gap: 2rem; }
 }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }

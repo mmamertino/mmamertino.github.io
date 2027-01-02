@@ -1,9 +1,15 @@
 /*-- scss:defaults --*/
-// Light palette. Contrast against $body-bg: text 16.7, muted 6.2, accent 6.4 (WCAG AA needs 4.5).
+// Light palette: terracotta is the signature colour, slate blue the second accent,
+// warm ivory sets sections apart from the white page.
+// Contrast (WCAG AA needs 4.5) on white / on ivory:
+//   text 16.7 / 15.1, muted 6.2 / 5.6, terracotta 6.4 / 5.8, slate blue 6.3 / 5.7, heading 9.8 / 8.9
 $body-bg: #ffffff;
 $body-color: #1c1e21;
-$mm-surface: #f6f4ef;
+$mm-surface: #f8f3e8;   // warm ivory: page bands, boxes
+$mm-tile: #f1e8d7;      // deeper ivory: panel behind the post illustrations
 $mm-muted: #5b616a;
-$mm-rule: #dedad2;
-$mm-accent: #a63d17;
+$mm-rule: #e4dccb;
+$mm-accent: #a63d17;    // terracotta: links, writing
+$mm-accent2: #46618a;   // slate blue: labels, dates, research
+$mm-heading: #2f4560;   // deep slate blue: section headings
 $link-color: $mm-accent;

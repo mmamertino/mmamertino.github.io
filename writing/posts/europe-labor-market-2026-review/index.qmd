@@ -3,6 +3,9 @@ title: "Europe's Labor Market: 2026 in Review and the Road Ahead"
 date: 2026-12-21
 description: "Euro area unemployment rose in 2026 for the first time since the pandemic, as employers hired less, young workers lost ground and job growth leaned on the public sector and on workers born abroad."
 image: /assets/img/cards/europe-labor-market-2026-review.png
+cover: cover.svg
+hero: figure-1.png
+hero_alt: "Line chart of hiring rates (share of workers who started their job in the past three months), 2019 to Q3 2026. Spain fell from 6.3% to 5.9% and France from 4.9% to 4.4%; Germany rose from 3.9% to 4.2%. Italy's line drops to 1.8%, flagged as under-recorded since 2024."
 ---
 
 > *The European labor market lost some of its shine in 2026. Unemployment is rising for the first time since the pandemic even though layoffs remain low, as employers hire less and young workers find it harder to get a foot in the door.*

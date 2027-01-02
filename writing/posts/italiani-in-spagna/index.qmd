@@ -3,6 +3,9 @@ title: "Quanti sono davvero gli italiani che si trasferiscono in Spagna?"
 date: 2026-06-15
 description: "In Italian. Italians in Spain are at a record high, but most of the recent increase comes from Italian citizens born elsewhere and from a statistical effect, not from a sudden exodus."
 image: /assets/img/cards/italiani-in-spagna.png
+cover: cover.svg
+hero: figure-1.png
+hero_alt: "Grafico ad aree: cittadini italiani residenti in Spagna per luogo di nascita, al 1° gennaio, dai primi anni 2000 al 2025. Il totale sale da circa 40.000 a quasi 350.000; i nati in Italia sono oltre 150.000, gli altri sono nati fuori dall'Italia, in gran parte per ius sanguinis."
 lang: it
 ---
 

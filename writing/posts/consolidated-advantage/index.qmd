@@ -3,6 +3,7 @@ title: "Wage inequality and the rise of the \"consolidated advantage\" (paper re
 date: 2021-04-12
 description: "A review of a working paper by Nathan Wilmers and Clem Aeppli, which finds that high-paying jobs increasingly cluster in high-paying firms."
 image: /assets/img/cards/consolidated-advantage.png
+cover: cover.svg
 ---
 
 Wage inequality in most advanced economies has risen persistently since the 1980s. A thought-provoking [new working paper](https://equitablegrowth.org/working-papers/consolidated-advantage-new-organizational-dynamics-of-wage-inequality/) by Nathan Wilmers (an assistant professor at the MIT Sloan School of Management) and Clem Aeppli (a Sociology PhD student at Harvard) contributes to our understanding of this trend by looking at the problem from a novel perspective.

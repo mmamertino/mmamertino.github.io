@@ -3,6 +3,7 @@ title: "Aging workforces: What can we learn from the Italian labor market?"
 date: 2023-07-03
 description: "Italy's shrinking, aging workforce is making hiring harder and skill mismatch worse: a cautionary tale for other economies that are aging fast."
 image: /assets/img/cards/aging-workforces-italy.png
+cover: cover.svg
 ---
 
 Italy ranks second only to Japan when it comes to population aging, with people aged 65 or older accounting for nearly one-quarter, or 24%, of the population in 2022. This is not news. The Italian population has been decreasing for nearly a decade, and last year the country recorded the lowest number of births ever. According to a new analysis by CDP Cassa Depositi e Prestiti, a public development bank, the working-age population (consisting of people aged 15-64) has declined by approximately 1.9 million since 2011, amounting to about 7% of today's labor force. The Italian statistical office (ISTAT) predicts a further reduction of 1.8 million people by 2030. While this issue is not new, it has become increasingly severe over time. Italy has witnessed more deaths than births for several years, and since 2014, migration flows have been insufficient to compensate for the declining fertility rate. Consequently, Italy's experience may offer a cautionary tale for other countries, both high- and middle-income, that are also facing rapid aging.

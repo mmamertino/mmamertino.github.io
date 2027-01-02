@@ -3,6 +3,9 @@ title: "Stuck Between Two Economic Models? Italy and the participation of women 
 date: 2024-12-11
 description: "Northern Italy is moving toward a model where work and motherhood coexist, while in the South the two still conflict."
 image: /assets/img/cards/italy-women-work-two-economic-models.png
+cover: cover.svg
+hero: figure-2.png
+hero_alt: "Scatter plot of total fertility rate against female labor force participation (%) across Italian provinces. A red trend line slopes down for provinces below 50% participation and a blue one slopes up above 50%; Bolzano stands out with the highest fertility, above 1.5."
 ---
 
 Italy faces a critical crossroads in its labor market and demographic dynamics, caught between two economic models that shape women’s participation in the workforce and fertility rates. While wealthier northern regions are adapting to a modern framework where work and motherhood coexist, the southern regions remain entrenched in traditional patterns, where these roles are often in conflict. Addressing this divide is essential for Italy to reverse declining birth rates, increase female labor force participation, and tackle the challenges of an aging population.

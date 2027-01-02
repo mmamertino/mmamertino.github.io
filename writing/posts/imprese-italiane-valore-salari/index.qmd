@@ -3,6 +3,9 @@ title: "Le imprese italiane trattengono più valore e pagano meno"
 date: 2026-12-14
 description: "In Italian. Compared with Germany, Italian firms in manufacturing and in information and communication pass a smaller share of the value they create on to workers, which suggests there is room for higher pay."
 image: /assets/img/cards/imprese-italiane-valore-salari.png
+cover: cover.svg
+hero: figure-1.png
+hero_alt: "Grafico a punti: quota del valore aggiunto che resta alle imprese dopo il costo del lavoro, Italia e Germania, 2024. L'Italia supera la Germania in manifattura (38% contro 28%) e in informazione e comunicazione (38% contro 24%), non in trasporti e servizi amministrativi."
 lang: it
 ---
 

@@ -3,6 +3,9 @@ title: "Same Unemployment, Different Labor Markets"
 date: 2026-01-26
 description: "Southern Europe's unemployment rate now matches the Nordic countries', but employment and participation rates still show a gap of more than ten percentage points."
 image: /assets/img/cards/same-unemployment-different-labor-markets.png
+cover: cover.svg
+hero: figure-2.png
+hero_alt: "Line chart of the employment rate, ages 15 to 64, 2010 to 2025. The GIPS average (Portugal, Italy, Greece, Spain) falls from about 58% to about 55% in 2013, then climbs to about 65%; the SNIFD average (Sweden, Norway, Iceland, Finland, Denmark) rises from about 72% to about 76%."
 ---
 
 If you had told me in 2012 that Southern Europe would one day have lower unemployment than countries such as Sweden or Finland, I would have found that hard to believe. Back then, the sovereign debt crisis was in full swing, Greece and Spain were mired in double-digit unemployment, with rates touching 28% and 26% respectively at their worst. Italy and Portugal weren't far behind. Fast forward to late 2025, and the tables have turned: the population-weighted unemployment rate in the GIPS bloc now sits side-by-side with the SNIFD countries (Sweden, Norway, Iceland, Finland, and Denmark). Finland's unemployment rate has reached 10.6%—its worst level since 2010—while Sweden hovers at 8.8%. Meanwhile, Italy and Portugal have both hit 5.7%, and even Greece, which peaked at 28.3% in 2013, is now at 8.2%. [The Economist pointed this out](https://www.economist.com/finance-and-economics/2026/01/22/national-job-stereotypes-need-updating) with a pretty stark chart (see Figure 1). But, as many of us know, unemployment does not tell the whole story when it comes to the overall labor market performance in a country. What's happening beneath the convergence in unemployment we observed? I took a look at employment and labor force participation trends to understand this better.

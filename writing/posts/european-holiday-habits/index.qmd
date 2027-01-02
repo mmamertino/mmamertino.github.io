@@ -3,6 +3,9 @@ title: "European Holiday Habits: The North-South Vacation Divide 🏖️🌍"
 date: 2024-08-15
 description: "Eurostat data show a North-South divide in when Europeans take their holidays, how often they travel and how long they stay away."
 image: /assets/img/cards/european-holiday-habits.png
+cover: cover.svg
+hero: figure-1.png
+hero_alt: "Line chart of the share of yearly personal trips of 4 nights or more taken in each month of 2019, for 11 EU countries and the EU27. Trips bunch in July and August: Greece peaks near 40% in August, Portugal and Italy near 33%, while Germany's line is much flatter."
 ---
 
 On the day of *Ferragosto* (*Feriae Augusti*), the quintessential peak of summer in Italy celebrated since Roman times, it's as good a time as any to explore the holiday habits of people across Europe. Let's delve into the data to see how Europeans schedule their holidays, how often they get away, and for how long.

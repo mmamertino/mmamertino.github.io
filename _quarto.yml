@@ -11,6 +11,8 @@ project:
     - "assets/charts/**"
     - "assets/cv/**"
     - "assets/favicon.svg"
+    # The small illustration in each post's title band
+    - "writing/posts/*/cover.svg"
 
 website:
   title: "Mariano Mamertino"

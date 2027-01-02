@@ -3,6 +3,7 @@ title: "How strong is the case for labor shortages?"
 date: 2021-05-26
 description: "As economies reopened in 2021, claims of worker shortages grew louder. The evidence was mixed, and most of the likely drivers looked temporary."
 image: /assets/img/cards/labor-shortages.png
+cover: cover.svg
 ---
 
 As economies have started to reopen in recent weeks –with the hospitality and leisure sectors at the forefront– claims of workers' shortages on both sides of the Atlantic got louder. This is happening even as unemployment remains on average between 1 and 2pp above pre-pandemic levels and employment remains depressed (not to mention the millions of workers still furloughed in Europe). What should we make of this?

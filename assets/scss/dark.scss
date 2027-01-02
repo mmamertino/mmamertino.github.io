@@ -1,9 +1,14 @@
 /*-- scss:defaults --*/
 // Dark palette. Contrast against $body-bg: text 14.7, muted 7.7, accent 8.9 (WCAG AA needs 4.5).
+// The second accent and the heading colour fall back to the existing greys here,
+// so the dark theme keeps its look; only the light theme gains slate blue and ivory.
 $body-bg: #131518;
 $body-color: #e9e6df;
 $mm-surface: #1c1f24;
+$mm-tile: #ece4d3;      // post illustrations are drawn for a light panel, like the charts
 $mm-muted: #a4a9b1;
 $mm-rule: #33373e;
 $mm-accent: #f2a27c;
+$mm-accent2: $mm-muted;
+$mm-heading: $body-color;
 $link-color: $mm-accent;
