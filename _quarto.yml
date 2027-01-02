@@ -15,7 +15,7 @@ project:
 website:
   title: "Mariano Mamertino"
   description: "Mariano Mamertino is a senior economist at the Burning Glass Institute. Research on jobs, education and skills."
-  # Test address. Changes to https://www.marianomamertino.com when the domain moves (Phase 4).
+  # The live address. The CNAME file beside this file tells GitHub Pages the same thing.
   site-url: "https://www.marianomamertino.com"
   favicon: assets/favicon.svg
   search: false
