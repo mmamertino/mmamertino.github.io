@@ -1,5 +1,7 @@
 # Events and broadcast appearances shown on the Media and speaking page.
-# One entry per event. `date` is the day of the event. `photo` is optional.
+# One entry per event. `date` is the day of the event; when only the month is
+# known, give the first of the month and add `date_precision: month`.
+# `photo` is optional. A photo taken by someone else needs `photo_credit`.
 #
 # - title: "Name of the session or programme"
 #   venue: "Organizer, city"
@@ -7,6 +9,8 @@
 #   url: https://example.org/programme        # optional
 #   photo: assets/img/event-file-name.jpg     # optional
 #   photo_alt: "What the photo shows"
+#   photo_credit: "Photographer's name"       # optional; shown under the event
+#   date_precision: month                     # optional; day (default) | month
 
 # Session title and day are from Mariano's own post about the panel; the linked
 # Banca d'Italia page confirms the symposium, its dates (20-21 April 2026) and venue.
@@ -17,11 +21,46 @@
   photo: assets/img/event-nabe-rome-2026.jpg
   photo_alt: "Mariano Mamertino seated at the panel table behind his name plate, beside two other panellists, in front of a large screen."
 
+# SIA's own report of the session (the linked page, dated 1 December 2023) names
+# Mariano among the speakers of the final keynote panel and says the forum ended
+# on 30 November. The session title is as in SIA's preview of 28 November 2023 and
+# in the report's headline; the report's text says "for 2023" once.
+- title: 'Keynote panel: "Actionable Economic Insights for 2024"'
+  venue: "SIA Executive Forum Europe, London"
+  date: 2023-11-30
+  url: https://www.staffingindustry.com/news/global-daily-news/recession-wage-growth-and-more-actionable-economic-insights-2024-0
+  # The photo shows the forum's welcome sign, not the panel. It comes from a recap
+  # of the forum by EMS, which credits its photographs to Sam Barnes:
+  # https://www.ems-ltd.org/2024/01/02/sia-executive-forum-europe-2023-succeeding-in-turbulent-times/
+  # Added at Mariano's request (2 January 2027), with the credit shown on the page.
+  photo: assets/img/event-sia-london-2023.jpg
+  photo_alt: "A sign reading 'Welcome to SIA Executive Forum Europe. Registration is Open', beside a lit Christmas tree."
+  photo_credit: "Sam Barnes"
+
+# Meeting, host and month are from Mariano's own LinkedIn post (November 2019), where
+# he says he showed how LinkedIn's Economic Graph can complement official labour
+# market statistics. The day is not known. Photo: Mariano's own.
+- title: "ECB working group on economic statistics"
+  venue: "Banque centrale du Luxembourg"
+  date: 2019-11-01
+  date_precision: month
+  photo: assets/img/event-ecb-luxembourg-2019.jpg
+  photo_alt: "A conference folder printed with the logo of the Banque centrale du Luxembourg, Eurosystème."
+
 - title: 'DG ECFIN on "Digitalisation in a low growth environment"'
   venue: "European Commission, Brussels"
   date: 2019-10-10
   photo: assets/img/event-european-commission-2019.jpg
   photo_alt: "Mariano Mamertino speaking at a European Commission meeting table, behind a name plate, with other participants beside him."
+
+# Audience, city and month are from Mariano's own LinkedIn post (December 2018) about
+# how LinkedIn data can help policy-makers. The day is not known. Photo supplied by Mariano.
+- title: "Session with World Bank officials from the South Asia Region"
+  venue: "LinkedIn, Singapore"
+  date: 2018-12-01
+  date_precision: month
+  photo: assets/img/event-world-bank-singapore-2018.jpg
+  photo_alt: "Mariano Mamertino speaking at a lectern marked InterContinental Singapore, below a large screen showing a World Bank and LinkedIn world map of migration."
 
 - title: "BBC Breakfast"
   venue: "BBC"

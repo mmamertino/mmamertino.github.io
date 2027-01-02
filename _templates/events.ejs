@@ -16,7 +16,8 @@ const authorLine = (item) => joinNames((item.authors || []).map((n) => n === "Ma
   <li>
     <% if (item.photo) { %><img src="<%= esc(item.photo) %>" alt="<%= esc(item.photo_alt) %>" loading="lazy"><% } %>
     <p class="name"><% if (item.url) { %><a href="<%= esc(item.url) %>"><%= esc(item.title) %></a><% } else { %><%= esc(item.title) %><% } %></p>
-    <p class="meta"><% if (item.venue) { %><%= esc(item.venue) %> · <% } %><time datetime="<%= isoDate(item) %>"><%= showDate(item) %></time></p>
+    <p class="meta"><% if (item.venue) { %><%= esc(item.venue) %> · <% } %><time datetime="<%= item.date_precision === "month" ? isoDate(item).slice(0, 7) : isoDate(item) %>"><%= showDate(item) %></time></p>
+    <% if (item.photo_credit) { %><p class="meta credit">Photo: <%= esc(item.photo_credit) %></p><% } %>
   </li>
 <% } %>
 </ul>

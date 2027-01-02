@@ -80,6 +80,8 @@ Each file starts with a comment that documents every field. One example of each:
   url: https://example.org/programme         # optional
   photo: assets/img/event-file-name.jpg      # optional; only photos Mariano may reuse
   photo_alt: "What the photo shows"
+  photo_credit: "Photographer's name"        # needed when someone else took the photo; shown under the event
+  date_precision: month                      # optional; when only the month is known, date is the first of the month
 ```
 
 `data/ignore.yml`
