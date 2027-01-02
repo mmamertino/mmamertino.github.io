@@ -15,11 +15,13 @@ const authorLine = (item) => joinNames((item.authors || []).map((n) => n === "Ma
 const inFolder = (item, file) => String(file).startsWith("/") ? String(file) : String(item.path).replace(/\\/g, "/").replace(/[^\/]*$/, "") + file;
 %>
 <ul class="plain-list post-list">
-<% for (const item of items) { %>
+<% for (const item of items) {
+     // An article from data/articles.yml names its outlet and links there; a post links to its own page.
+     const elsewhere = Boolean(item.outlet); %>
   <li>
     <div class="text">
-      <div class="meta"><time datetime="<%= isoDate(item) %>"><%= showDate(item) %></time></div>
-      <h2<% if (item.lang) { %> lang="<%= esc(item.lang) %>"<% } %>><a href="<%- item.path %>"><%= esc(item.title) %></a></h2>
+      <div class="meta"><time datetime="<%= isoDate(item) %>"><%= showDate(item) %></time><% if (elsewhere) { %> · Published on <%= esc(item.outlet) %><% } %></div>
+      <h2<% if (item.lang) { %> lang="<%= esc(item.lang) %>"<% } %>><% if (elsewhere) { %><a href="<%= esc(item.url) %>"><%= esc(item.title) %></a><% } else { %><a href="<%- item.path %>"><%= esc(item.title) %></a><% } %></h2>
       <p><%= esc(item.description) %></p>
     </div>
     <% if (item.cover) { %><img class="post-art" src="<%= esc(inFolder(item, item.cover)) %>" alt="" width="400" height="300" loading="lazy"><% } %>

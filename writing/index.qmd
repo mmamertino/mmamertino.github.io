@@ -5,7 +5,9 @@ aliases:
   - /home/blog
 listing:
   id: posts
-  contents: "posts/*/index.qmd"
+  contents:
+    - "posts/*/index.qmd"
+    - ../data/articles.yml
   sort: "date desc"
   date-format: iso
   page-size: 100

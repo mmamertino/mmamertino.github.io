@@ -1,0 +1,21 @@
+# Articles by Mariano published by other outlets. They appear in the Writing list,
+# by date, among the posts; the title links to the outlet, and the text stays there.
+#
+# - title: "Title as the outlet shows it"
+#   outlet: "lavoce.info"
+#   date: 2026-02-13
+#   url: https://example.org/article
+#   lang: it                                   # only when the article is not in English
+#   description: "One sentence in our own words. Starts with 'In Italian.' for an Italian article."
+#   cover: /writing/posts/<slug>/cover.svg     # optional; the illustration of a related post
+
+# Title, author, date and section ("Lavoro") are as shown on the linked page.
+# It is the Italian version of the post "Same Unemployment, Different Labor Markets"
+# (26 January 2026): same opening, same country groups, same six figures.
+- title: "I mercati del lavoro di Nord e Sud Europa restano ancora diversi"
+  outlet: "lavoce.info"
+  date: 2026-02-13
+  url: https://lavoce.info/archives/110282/i-mercati-del-lavoro-di-nord-e-sud-europa-restano-ancora-diversi/
+  lang: it
+  description: "In Italian. Unemployment in Southern Europe now matches the Nordic countries', but employment and participation are still about ten percentage points lower."
+  cover: /writing/posts/same-unemployment-different-labor-markets/cover.svg

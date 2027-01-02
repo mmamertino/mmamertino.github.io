@@ -14,7 +14,7 @@ Personal website of Mariano Mamertino, economist. Built with Quarto, published w
 | `writing/archive/index.qmd` | Monthly commentary 2020–22, kept as published |
 | `media.qmd` | Press coverage, events, bios, headshot |
 | `about.qmd` | Career story, education, CV download |
-| `data/` | All list content: `publications.yml`, `media.yml`, `events.yml`, `inbox.md`, `ignore.yml` |
+| `data/` | All list content: `publications.yml`, `media.yml`, `events.yml`, `articles.yml`, `inbox.md`, `ignore.yml` |
 | `_templates/*.ejs` | How each list is drawn. Content never goes here |
 | `_templates/title-block.html` | The title band at the top of every post |
 | `assets/scss/` | Design: `site.scss` (layout and type), `light.scss` and `dark.scss` (colours). Light theme: terracotta for links and writing, slate blue for labels, headings and research, warm ivory bands to set sections apart |
@@ -82,6 +82,18 @@ Each file starts with a comment that documents every field. One example of each:
   photo_alt: "What the photo shows"
   photo_credit: "Photographer's name"        # needed when someone else took the photo; shown under the event
   date_precision: month                      # optional; when only the month is known, date is the first of the month
+```
+
+`data/articles.yml` (articles published by other outlets; shown in the Writing list, linking to the outlet)
+
+```yaml
+- title: "Title as the outlet shows it"
+  outlet: "lavoce.info"
+  date: 2026-02-13
+  url: https://example.org/article
+  lang: it                       # only when the article is not in English
+  description: "One sentence in our own words. Starts with 'In Italian.' for an Italian article."
+  cover: /writing/posts/<slug>/cover.svg   # optional; the illustration of a related post
 ```
 
 `data/ignore.yml`
