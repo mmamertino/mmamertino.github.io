@@ -16,7 +16,7 @@ website:
   title: "Mariano Mamertino"
   description: "Mariano Mamertino is a senior economist at the Burning Glass Institute. Research on jobs, education and skills."
   # Test address. Changes to https://www.marianomamertino.com when the domain moves (Phase 4).
-  site-url: "https://mmamertino.github.io"
+  site-url: "https://www.marianomamertino.com"
   favicon: assets/favicon.svg
   search: false
   open-graph:

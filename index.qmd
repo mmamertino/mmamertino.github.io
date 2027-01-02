@@ -33,8 +33,8 @@ include-in-header:
       "worksFor": { "@type": "Organization", "name": "Burning Glass Institute", "url": "https://www.burningglassinstitute.org/" },
       "alumniOf": { "@type": "CollegeOrUniversity", "name": "Bocconi University" },
       "knowsAbout": ["Labor economics", "Jobs", "Education", "Skills"],
-      "url": "https://mmamertino.github.io/",
-      "image": "https://mmamertino.github.io/assets/img/mariano-mamertino-headshot.jpg",
+      "url": "https://www.marianomamertino.com/",
+      "image": "https://www.marianomamertino.com/assets/img/mariano-mamertino-headshot.jpg",
       "sameAs": [
         "https://www.linkedin.com/in/mamertino",
         "https://bsky.app/profile/mmamertino.bsky.social",
